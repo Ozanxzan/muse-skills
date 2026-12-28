@@ -42,22 +42,42 @@ for d in sorted(SKILLS.iterdir()):
     if d.is_dir() and (d / "SKILL.md").exists():
         rows.append((d.name, *parse(d)))
 
+
+def anchor(i, name, folder):
+    return re.sub(r"[^a-z0-9_ -]", "", f"{i} {name} {folder}".lower()).replace(" ", "-")
+
+# README ringkas: download di atas, detail di file terpisah
 out = []
 out.append("# Muse Skills\n")
 out.append("![Maskot Muse yang lucu dengan kotak skill](assets/muse-mascot.webp)\n")
-out.append("Kumpulan skill custom untuk Muse, diekspor 28 Desember 2026.\n")
-out.append(f"- **{len(rows)} skill** di folder [`skills/`](skills/), masing-masing dengan `SKILL.md` dan file pendampingnya.")
-out.append("- Skill bawaan sistem Muse dan skill privat/personal tidak dimasukkan.")
-out.append("- Setiap skill tetap tunduk pada lisensi dan atribusi aslinya di dalam folder skill tersebut. Repo ini tidak mengklaim lisensi tunggal atas semua isinya.")
-out.append("- README ini dibuat otomatis oleh [`scripts/generate-readme.py`](scripts/generate-readme.py); jalankan ulang skrip itu sesudah menambah atau mengubah skill.\n")
+out.append(f"Kumpulan **{len(rows)} skill custom untuk Muse**, masing-masing dengan `SKILL.md` dan file pendampingnya.\n")
+out.append("## Download\n")
+out.append(f"**[Download muse-skills.zip](muse-skills.zip)** — semua {len(rows)} skill dalam satu file ZIP.\n")
+out.append("Atau clone repo ini:\n")
+out.append("```bash\ngit clone https://github.com/Ozanxzan/muse-skills.git\n```\n")
+out.append("## Daftar skill\n")
+out.append("Penjelasan detail setiap skill ada di **[DAFTAR-SKILL.md](DAFTAR-SKILL.md)**.\n")
+out.append(f"<details>\n<summary>Lihat nama {len(rows)} skill</summary>\n")
+for i, (folder, name, desc, *_rest) in enumerate(rows, 1):
+    out.append(f"{i}. [{name}](DAFTAR-SKILL.md#{anchor(i, name, folder)}) (`{folder}`)")
+out.append("\n</details>\n")
 out.append("## Cara pakai\n")
 out.append("Salin folder skill yang dibutuhkan ke folder skill agenmu, misalnya:\n")
 out.append("```bash\ncp -r skills/ponytail ~/.muse/skills/\n```\n")
 out.append("Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untuk Muse, jadi nama tool, path, dan aturan kerja di dalamnya mungkin perlu disesuaikan untuk agen lain.\n")
+out.append("## Catatan\n")
+out.append("- Skill bawaan sistem Muse dan skill privat/personal tidak dimasukkan.")
+out.append("- Setiap skill tetap tunduk pada lisensi dan atribusi aslinya di dalam folder skill tersebut. Repo ini tidak mengklaim lisensi tunggal atas semua isinya.")
+out.append("- README dan daftar skill dibuat otomatis oleh [`scripts/generate-readme.py`](scripts/generate-readme.py); jalankan ulang skrip itu sesudah menambah atau mengubah skill.")
+(ROOT / "README.md").write_text("\n".join(out) + "\n")
+
+# DAFTAR-SKILL.md: penjelasan detail setiap skill
+out = []
+out.append("# Daftar Skill\n")
+out.append(f"Penjelasan detail {len(rows)} skill. Kembali ke [README](README.md) untuk download.\n")
 out.append("## Daftar isi\n")
 for i, (folder, name, desc, *_rest) in enumerate(rows, 1):
-    anchor = re.sub(r"[^a-z0-9_ -]", "", f"{i} {name} {folder}".lower()).replace(" ", "-")
-    out.append(f"{i}. [{name}](#{anchor}) (`{folder}`)")
+    out.append(f"{i}. [{name}](#{anchor(i, name, folder)}) (`{folder}`)")
 out.append("\n## Penjelasan detail setiap skill\n")
 for i, (folder, name, desc, headings, nfiles, subdirs) in enumerate(rows, 1):
     out.append(f"### {i}. {name} (`{folder}`)\n")
@@ -66,6 +86,5 @@ for i, (folder, name, desc, headings, nfiles, subdirs) in enumerate(rows, 1):
         out.append("**Isi utama `SKILL.md`:** " + "; ".join(headings[:10]) + ("." if len(headings) <= 10 else f"; dan {len(headings)-10} bagian lain."))
     extra = f" Folder pendamping: {', '.join('`'+s+'/`' for s in subdirs)}." if subdirs else " Tanpa folder pendamping."
     out.append(f"**File:** {nfiles} file di [`skills/{folder}/`](skills/{folder}/), mulai dari [`SKILL.md`](skills/{folder}/SKILL.md).{extra}\n")
-
-(ROOT / "README.md").write_text("\n".join(out) + "\n")
-print(f"README.md: {len(rows)} skill")
+(ROOT / "DAFTAR-SKILL.md").write_text("\n".join(out) + "\n")
+print(f"README.md + DAFTAR-SKILL.md: {len(rows)} skill")
