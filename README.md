@@ -4,6 +4,8 @@
 
 Kumpulan **145 skill custom untuk Muse**, masing-masing dengan `SKILL.md` dan file pendampingnya.
 
+A collection of **145 custom skills for Muse**, each with its own `SKILL.md` and supporting files. Skill descriptions are available in English and Indonesian in [DAFTAR-SKILL.md](DAFTAR-SKILL.md).
+
 ## Download
 
 **[Download muse-skills.zip](https://github.com/Ozanxzan/muse-skills/releases/latest/download/muse-skills.zip)** — semua 145 skill dalam satu file ZIP.

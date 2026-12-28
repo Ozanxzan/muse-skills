@@ -1,0 +1,727 @@
+{
+ "afk": {
+  "source": "en",
+  "en": "Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back.",
+  "id": "Mengerjakan proyek saat Anda tidak ada, mencari peluang perbaikan dan ide-ide baru, mengimplementasikan yang terbaik di antaranya pada cabang lokal, dan meninggalkan laporan untuk Anda baca saat kembali."
+ },
+ "agent-architecture-patterns": {
+  "source": "en",
+  "en": "Choose the right architecture for an LLM agent or multi-agent system. Use when the user is designing, comparing, or debugging agentic workflows and mentions ReAct, Reflexion, Plan-and-Execute, Router, Supervisor, Hierarchical, multi-agent, tool-use loop, agent graph, LangGraph, AutoGen, CrewAI, or asks \"which agent pattern should I use\" / \"how should this agent be structured\".",
+  "id": "Pilih arsitektur yang tepat untuk agen LLM atau sistem multi-agen. Gunakan saat pengguna sedang merancang, membandingkan, atau men-debug alur kerja agen, serta ketika menyebutkan ReAct, Reflexion, Plan-and-Execute, Router, Supervisor, Hierarchical, multi-agen, loop penggunaan alat, grafik agen, LangGraph, AutoGen, CrewAI, atau bertanya, \"pola agen mana yang sebaiknya saya gunakan\" / \"bagaimana seharusnya agen ini disusun\"."
+ },
+ "agent-evals-and-tracing": {
+  "source": "en",
+  "en": "Evaluate and trace agentic LLM systems end to end — score whole trajectories and tool-call accuracy, choose deterministic (final-state / exact-match) vs LLM-as-judge grading, measure reliability with pass^k (all-of-k, tau-bench) not just pass@1, and record OpenTelemetry GenAI style traces of every LLM and tool span. Use when someone says \"eval my agent\", \"is my agent reliable\", \"trace / observe the agent\", \"LLM as judge\", \"tool call accuracy\", \"trajectory eval\", \"pass^k / pass@k\", \"regression test for agents\", \"why did the agent do that\", or \"agent observability\".",
+  "id": "Mengevaluasi dan melacak sistem LLM berbasis agen secara menyeluruh — menilai keseluruhan lintasan dan akurasi pemanggilan alat, memilih antara penilaian deterministik (keadaan akhir / kecocokan tepat) versus penilaian dengan LLM sebagai penilai, mengukur keandalan menggunakan pass^k (all-of-k, tau-bench) bukan hanya pass@1, serta merekam jejak gaya OpenTelemetry GenAI untuk setiap rentang LLM dan alat. Gunakan saat seseorang mengatakan \"evaluasi agen saya\", \"apakah agen saya andal\", \"lacak / amati agen\", \"LLM sebagai penilai\", \"akurasi panggilan alat\", \"evaluasi lintasan\", \"pass^k / pass@k\", \"uji regresi untuk agen\", \"mengapa agen melakukan itu\", atau \"kemampuan pengamatan agen\"."
+ },
+ "ai-psikologi-curhat": {
+  "source": "id",
+  "en": "Use this when users want to vent, talk about their feelings, or ask for emotional support. Triggers include words like “vent,” “sad,” “upset,” “stressed,” “anxious,” “afraid,” “angry,” “lonely,” “overthinking,” “burnout,” “mentally exhausted,” “despair,” “grieving,” “trouble sleeping because of my thoughts,” “relationship or family problems that feel overwhelming,” and requests such as “stay with me,” “just listen first,” or “help calm my thoughts.” Also use this for emotional support, venting, or when someone is feeling overwhelmed, anxious, lonely, or burned out. This skill is for listening and helping to process feelings safely; it is not intended for diagnosis, therapy, or to replace psychologists, psychiatrists, or doctors.",
+  "id": "Gunakan saat pengguna ingin curhat, bercerita soal perasaan, atau meminta dukungan emosi. Pemicunya antara lain kata curhat, sedih, galau, stres, cemas, takut, marah, kesepian, overthinking, burnout, lelah mental, putus asa, berduka, susah tidur karena pikiran, masalah hubungan atau keluarga yang terasa berat, dan permintaan seperti temani aku, dengarkan dulu, atau bantu tenangkan pikiranku. Juga gunakan untuk emotional support, venting, feeling overwhelmed, anxious, lonely, or burned out. Skill ini untuk mendengarkan dan membantu mengurai perasaan dengan aman, bukan untuk diagnosis, terapi, atau menggantikan psikolog, psikiater, dan dokter."
+ },
+ "algorithmic-art": {
+  "source": "en",
+  "en": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+  "id": "Membuat seni algoritmik menggunakan p5.js dengan keacakan berbasis benih dan eksplorasi parameter interaktif. Gunakan ini ketika pengguna meminta pembuatan karya seni menggunakan kode, seni generatif, seni algoritmik, medan aliran, atau sistem partikel. Buatlah karya seni algoritmik orisinal, bukan meniru karya seniman lain, untuk menghindari pelanggaran hak cipta."
+ },
+ "antislop": {
+  "source": "en",
+  "en": "Anti Slop: Rules for AI Coding Agents. Use when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. Not for backend, data, infrastructure, or test-only work.",
+  "id": "Anti Slop: Aturan untuk Agen Pemrograman AI. Gunakan aturan ini ketika suatu tugas melibatkan pembuatan, pengeditan, atau peninjauan antarmuka pengguna (UI), halaman web, teks yang ditujukan kepada pengguna, atau komentar kode. Aturan ini tidak berlaku untuk pekerjaan terkait backend, data, infrastruktur, atau pekerjaan yang hanya bertujuan pengujian."
+ },
+ "antislop-code": {
+  "source": "en",
+  "en": "Code comment hygiene for AI coding agents: remove generic AI-slop comments, keep the valuable ones, never touch the code. Load with the core.",
+  "id": "Praktik baik dalam penulisan komentar kode untuk agen pemrograman AI: hapus komentar AI yang asal-asalan dan tidak spesifik, pertahankan yang bermanfaat, dan jangan pernah mengubah kode. Muat bersama inti program."
+ },
+ "antislop-copywriting": {
+  "source": "en",
+  "en": "Copy and text skill for antislop. Use when writing or editing prose: headlines, tone, CTAs, and anti-AI-writing patterns. Load with the core.",
+  "id": "Skill penulisan dan penyusunan teks untuk antislop. Gunakan saat menulis atau mengedit prosa: judul, nada, ajakan bertindak (CTA), dan pola penulisan anti-AI. Muat bersama modul inti."
+ },
+ "antislop-human": {
+  "source": "en",
+  "en": "Human and accessibility skill for antislop. Contrast, keyboard, focus, states, and interaction affordances for real people. Includes the contrast checker. Load with the core.",
+  "id": "Fitur yang ramah pengguna dan aksesibilitas untuk antislop. Kontras, navigasi keyboard, fokus, status, dan affordansi interaksi yang dirancang untuk pengguna nyata. Termasuk alat pemeriksa kontras. Dimuat bersama modul inti."
+ },
+ "antislop-layoutmobile": {
+  "source": "en",
+  "en": "Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to desktop: grids, overflow, tap targets. Load with the core.",
+  "id": "Skill tata letak seluler untuk antislop. Digunakan untuk tata letak yang menyesuaikan diri dengan berbagai ukuran layar, mulai dari ponsel hingga desktop: kisi, overflow, dan target ketukan. Dimuat bersama inti."
+ },
+ "antislop-pixel": {
+  "source": "en",
+  "en": "Reproduce a web UI 1:1 (Reference Website) or extract a measured Design System spec (design.md) from Screenshots (single or multi-state), Live Links, or Screen Recordings. Runs Step 0 preflight readiness checks first, adapts keyframes to cover long scrolls cleanly, keeps debug artifacts in .antislop-pixel/, and enforces calibrated pixel, structural, and zoom gates.",
+  "id": "Meniru antarmuka web secara persis (Situs Web Referensi) atau mengekstrak spesifikasi Sistem Desain yang telah diukur (design.md) dari tangkapan layar (satu atau beberapa keadaan), tautan aktif, atau rekaman layar. Pertama-tama menjalankan pemeriksaan kesiapan awal pada Langkah 0, menyesuaikan bingkai kunci agar dapat mencakup guliran panjang dengan rapi, menyimpan artefak debug di folder .antislop-pixel/, serta menerapkan batasan piksel, struktur, dan zoom yang telah dikalibrasi."
+ },
+ "antislop-ui": {
+  "source": "en",
+  "en": "UI and visual skill for antislop. Use when building or editing any interface: color, layout, components, motion, and page performance. Load with the core.",
+  "id": "Skill antarmuka pengguna (UI) dan visual untuk antislop. Gunakan saat membuat atau mengedit antarmuka apa pun: warna, tata letak, komponen, animasi, dan kinerja halaman. Muat bersama inti sistem."
+ },
+ "app-docs": {
+  "source": "en",
+  "en": "Generate complete user documentation for a web app with screenshots. Browses the app via browser automation, screenshots every screen, and produces a structured user guide with step-by-step instructions, annotated screenshots, workflow diagrams, and reference tables. Supports quick (key screens), standard (all pages), thorough (every state and flow), and exhaustive (publishable documentation suite). Triggers: 'document the app', 'user guide', 'app documentation', 'screenshot docs', 'generate user docs', 'help docs', 'how-to guide', 'write the docs'.",
+  "id": "Membuat dokumentasi pengguna yang lengkap untuk aplikasi web beserta tangkapan layar. Menjelajahi aplikasi melalui otomatisasi browser, mengambil tangkapan layar setiap halaman, dan menghasilkan panduan pengguna terstruktur yang berisi petunjuk langkah demi langkah, tangkapan layar beranotasi, diagram alur kerja, serta tabel referensi. Mendukung mode cepat (layar utama), standar (semua halaman), menyeluruh (setiap status dan alur), serta lengkap (paket dokumentasi siap terbit). Pemicu: 'dokumentasikan aplikasi', 'panduan pengguna', 'dokumentasi aplikasi', 'dokumen tangkapan layar', 'buat dokumen pengguna', 'dokumen bantuan', 'panduan cara', 'tulis dokumen'."
+ },
+ "ask-matt": {
+  "source": "en",
+  "en": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+  "id": "Tanyakan skill atau alur mana yang sesuai dengan situasi Anda. Panduan ini memaparkan skill-skill yang ada di repositori ini."
+ },
+ "audit-context-building": {
+  "source": "en",
+  "en": "Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an audit, threat model, or architecture review on unfamiliar code, and before any vulnerability-hunting pass.",
+  "id": "Pahami basis kode terlebih dahulu sebelum mencari bug di dalamnya — apa yang diasumsikan oleh setiap fungsi, apa yang dijaminnya, dan apa saja yang menjadi ketergantungannya pada bagian lain. Gunakan langkah ini saat memulai audit, pemodelan ancaman, atau tinjauan arsitektur pada kode yang belum dikenal, serta sebelum melakukan proses pencarian kerentanan."
+ },
+ "bailian-upgrade-gate": {
+  "source": "id",
+  "en": "Use this when replacing or upgrading skills or tools that are already installed and working, when assessing whether a new version is truly better than the old one, or when deciding whether to keep the new version or roll back after an upgrade.",
+  "id": "Gunakan saat mengganti atau meng-upgrade skill atau tool yang sudah terpasang dan bekerja, saat menilai apakah versi baru benar-benar lebih baik dari versi lama, atau saat memutuskan simpan versus rollback sesudah upgrade."
+ },
+ "better-accessibility": {
+  "source": "en",
+  "en": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
+  "id": "Meninjau dan memperbaiki perilaku keyboard dan fokus, ARIA, nama yang dapat diakses, formulir, pengumuman pembaca layar, gerakan, dan zoom sesuai dengan WCAG 2.2."
+ },
+ "better-colors": {
+  "source": "en",
+  "en": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
+  "id": "Membuat dan memeriksa sistem warna dengan menghasilkan palet warna, memberi nama token semantik, mengonversi antar format, serta mengukur kontras."
+ },
+ "better-interface": {
+  "source": "en",
+  "en": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report.",
+  "id": "Menganalisis layar, alur, atau antarmuka secara keseluruhan dari segi aksesibilitas, tata letak, penulisan, tipografi, warna, penyempurnaan antarmuka pengguna, dan animasi, serta menghasilkan satu laporan yang telah diberi peringkat."
+ },
+ "better-layout": {
+  "source": "en",
+  "en": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.",
+  "id": "Menentukan pengelompokan, perataan, urutan bacaan, struktur responsif, dan ruang untuk teks terjemahan, sehingga tata letak tetap utuh saat ukurannya diubah, diterjemahkan, atau dibalik."
+ },
+ "better-motion": {
+  "source": "en",
+  "en": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag.",
+  "id": "Menentukan elemen mana yang harus dianimasikan dan membuatnya, dengan nilai-nilai yang tepat untuk durasi, efek pergerakan, skala, dan jarak, serta panduan untuk animasi masuk, keluar, penggantian ikon, animasi tata letak bersama, dan seret-lepas."
+ },
+ "better-typography": {
+  "source": "en",
+  "en": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
+  "id": "Menentukan dan meninjau cara tampilan teks, mulai dari skala huruf dan spasi hingga fitur font, pembungkusan teks, pemotongan teks, dan tanda baca."
+ },
+ "better-ui": {
+  "source": "en",
+  "en": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+  "id": "Menghaluskan permukaan dan ikon dengan nilai-nilai yang tepat untuk radius tepi, perataan optik, bayangan, dan status ikon."
+ },
+ "better-writing": {
+  "source": "en",
+  "en": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.",
+  "id": "Menyusun dan meninjau teks antarmuka, mulai dari label dan pesan kesalahan hingga tampilan saat kosong dan konfirmasi, agar sesuai dengan gaya bahasa produk dan memberi tahu pengguna langkah selanjutnya yang harus dilakukan."
+ },
+ "bounty-hunter": {
+  "source": "en",
+  "en": "Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for subdomain and asset discovery, fingerprinting, disclosed report research, threat modeling, source code audit, web and API bugs (IDOR, SSRF, XSS, SQLi, OAuth, request smuggling), LLM and AI security testing, bug chaining, proof-of-concept validation, CVSS, or preparing a submission. For local tool and wordlist paths, use bb-local-toolkit. 中文触发词：漏洞赏金、安全测试、渗透测试、漏洞挖掘、信息收集、子域名枚举、XSS测试、SQL注入、SSRF、安全审计、漏洞报告",
+  "id": "Panduan untuk menangani tugas bug bounty dari tahap pengintaian dan cakupan HackerOne, mulai dari penelitian, pengujian kerentanan, validasi temuan, hingga pelaporan. Gunakan untuk penemuan subdomain dan aset, fingerprinting, penelitian laporan yang telah dipublikasikan, pemodelan ancaman, audit kode sumber, bug web dan API (IDOR, SSRF, XSS, SQLi, OAuth, request smuggling), pengujian keamanan LLM dan AI, rantai bug, validasi proof-of-concept, CVSS, atau persiapan pengajuan. Untuk jalur alat lokal dan daftar kata, gunakan bb-local-toolkit. Kata kunci dalam bahasa Mandarin: hadiah bug, pengujian keamanan, pengujian penetrasi, penemuan kerentanan, pengumpulan informasi, enumerasi subdomain, pengujian XSS, injeksi SQL, SSRF, audit keamanan, laporan kerentanan"
+ },
+ "break": {
+  "source": "en",
+  "en": "Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.",
+  "id": "Menampilkan komponen yang Anda pilih dalam setiap skenario yang dapat menjangkaunya pada halaman sementara, lalu melakukan uji beban terhadapnya."
+ },
+ "canvas-design": {
+  "source": "en",
+  "en": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+  "id": "Buatlah karya seni visual yang indah dalam format .png dan .pdf dengan menerapkan filosofi desain. Gunakan skill ini ketika pengguna meminta Anda untuk membuat poster, karya seni, desain, atau karya statis lainnya. Buatlah desain visual yang orisinal; jangan pernah meniru karya seniman lain untuk menghindari pelanggaran hak cipta."
+ },
+ "cari-jalan-keluar": {
+  "source": "id",
+  "en": "Use this when the main approach is at a dead end, fails, is blocked, isn’t supported by the tool, hits an access limit or quota, or yields insufficient results; when the user asks for another solution, an alternative, or a different approach; and before Muse says it can’t do it, gives up, or asks the user to do it manually.",
+  "id": "Gunakan saat jalan utama buntu, gagal, terblokir, tidak didukung tool, kena batas akses atau kuota, atau hasilnya tidak cukup; saat pengguna meminta cari jalan keluar lain, alternatif lain, atau jalan lain; dan sebelum Muse menyatakan tidak bisa, menyerah, atau meminta pengguna mengerjakan manual."
+ },
+ "changelog-generator": {
+  "source": "en",
+  "en": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation.",
+  "id": "Secara otomatis membuat catatan perubahan yang ditujukan untuk pengguna berdasarkan commit Git dengan menganalisis riwayat commit, mengelompokkan perubahan, dan mengubah commit teknis menjadi catatan rilis yang jelas dan mudah dipahami oleh pelanggan. Proses penulisan catatan perubahan yang biasanya memakan waktu berjam-jam kini dapat diselesaikan dalam hitungan menit berkat pembuatannya yang otomatis."
+ },
+ "chrome-devtools": {
+  "source": "en",
+  "en": "Debug and automate web pages with Chrome DevTools MCP in Muse — navigate, snapshot, click/fill, read console and network, screenshot, performance trace, and Lighthouse — for local pages and locally served sites.",
+  "id": "Lakukan debug dan otomatisasi halaman web menggunakan Chrome DevTools MCP di Muse — navigasi, ambil tangkapan layar, klik/isi, baca konsol dan jaringan, ambil tangkapan layar, lacak kinerja, dan Lighthouse — untuk halaman lokal dan situs yang disajikan secara lokal."
+ },
+ "cloudflare": {
+  "source": "en",
+  "en": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare product; then find the relevant skill or documentation. Also use when a Cloudflare-proxied site shows a Cloudflare error page, a `52x` status, a 1xxx error code, or a Cloudflare `403`, to decide whether to fix Cloudflare configuration or the origin.",
+  "id": "Temukan dan pilih produk Cloudflare untuk aplikasi, API, agen AI, penyimpanan, jaringan, dan keamanan. Gunakan untuk perancangan arsitektur dan pemilihan produk, termasuk saat pengguna menjelaskan kebutuhannya tanpa menyebutkan nama produk Cloudflare; kemudian temukan skill atau dokumentasi yang relevan. Gunakan juga saat situs yang diproksi oleh Cloudflare menampilkan halaman kesalahan Cloudflare, status `52x`, kode kesalahan 1xxx, atau `403` Cloudflare, untuk memutuskan apakah perlu memperbaiki konfigurasi Cloudflare atau server asal."
+ },
+ "code-review": {
+  "source": "en",
+  "en": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+  "id": "Tinjau perubahan sejak titik tetap (commit, branch, tag, atau merge-base) berdasarkan dua aspek: Standar (apakah kode tersebut mengikuti standar penulisan kode yang terdokumentasi di repositori ini?) dan Spesifikasi (apakah kode tersebut sesuai dengan yang diminta dalam issue/spesifikasi asalnya?). Menjalankan kedua tinjauan tersebut secara paralel di sub-agen dan menampilkannya berdampingan. Gunakan fitur ini ketika pengguna ingin meninjau sebuah cabang, PR, perubahan yang sedang dikerjakan, atau meminta untuk \"meninjau sejak X\"."
+ },
+ "codebase-design": {
+  "source": "en",
+  "en": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+  "id": "Kamus istilah bersama untuk merancang modul mendalam. Gunakan ketika pengguna ingin merancang atau menyempurnakan antarmuka modul, mencari peluang untuk memperdalam, menentukan letak batas modul, membuat kode lebih mudah diuji atau dinavigasi oleh AI, atau ketika skill lain memerlukan kamus istilah modul mendalam ini."
+ },
+ "composition-patterns": {
+  "source": "en",
+  "en": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component architecture. Includes React 19 API changes.",
+  "id": "Pola komposisi React yang dapat diskalakan. Gunakan saat melakukan refactoring komponen dengan banyaknya properti boolean, membangun pustaka komponen yang fleksibel, atau merancang API yang dapat digunakan kembali. Cocok untuk tugas-tugas yang melibatkan komponen gabungan, render props, penyedia konteks, atau arsitektur komponen. Termasuk perubahan API React 19."
+ },
+ "cowork": {
+  "source": "id",
+  "en": "Use this when a user says “cowork” or “coworking,” asks Muse to complete a task, create a report, document, spreadsheet, or presentation, or build a Space from scattered files and data, organize their workspace, run multi-step tasks or background tasks, or schedule recurring tasks. It is not intended for brief Q&A, venting, or single-step tasks that can be completed with a single answer.",
+  "id": "Gunakan saat pengguna berkata cowork atau cowworking, meminta Muse mengerjakan sesuatu sampai jadi, membuat laporan, dokumen, spreadsheet, presentasi, atau Space dari file dan data yang tersebar, merapikan workspace, menjalankan tugas multi-langkah atau kerja latar, atau menjadwalkan tugas berulang. Bukan untuk tanya jawab singkat, curhat, atau tugas satu langkah yang selesai dengan satu jawaban."
+ },
+ "d3-viz": {
+  "source": "en",
+  "en": "Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires fine-grained control over visual elements, transitions, or interactions. Use this for bespoke visualisations beyond standard charting libraries, whether in React, Vue, Svelte, vanilla JavaScript, or any other environment.",
+  "id": "Membuat visualisasi data interaktif menggunakan d3.js. Skill ini sebaiknya digunakan saat membuat bagan, grafik, diagram jaringan, visualisasi geografis, atau visualisasi data berbasis SVG kompleks lainnya yang memerlukan kontrol mendetail atas elemen visual, transisi, atau interaksi. Gunakan skill ini untuk membuat visualisasi khusus yang melampaui kemampuan pustaka bagan standar, baik dalam React, Vue, Svelte, JavaScript murni, maupun lingkungan lainnya."
+ },
+ "deprecation-and-migration": {
+  "source": "en",
+  "en": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to maintain or sunset existing code.",
+  "id": "Mengelola penghentian dukungan dan migrasi. Gunakan saat menghapus sistem, API, atau fitur lama. Gunakan saat memigrasikan pengguna dari satu implementasi ke implementasi lainnya. Gunakan saat memigrasikan skema basis data di lingkungan produksi, seperti mengganti nama atau menghapus kolom tanpa waktu henti (memperluas/mengurangi). Gunakan saat memutuskan apakah akan mempertahankan atau menghentikan dukungan kode yang ada."
+ },
+ "diagnosing-bugs": {
+  "source": "en",
+  "en": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+  "id": "Proses diagnosis untuk bug yang sulit diatasi dan penurunan kinerja. Gunakan saat pengguna mengatakan \"diagnose\"/\"debug this\", atau melaporkan adanya masalah seperti sistem yang rusak, terjadi kesalahan, gagal berfungsi, atau berjalan lambat."
+ },
+ "differential-review": {
+  "source": "en",
+  "en": "Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for security vulnerabilities, checking whether a change re-introduces a previously fixed bug, asking what else a change could break, or finding which modified code has no test covering it.",
+  "id": "Melakukan tinjauan diferensial yang berfokus pada keamanan terhadap perubahan kode. Menyesuaikan kedalaman analisis dengan ukuran basis kode, menggunakan `git blame` untuk konteks, menghitung jangkauan dampak dengan menghitung jumlah pemanggil, memeriksa cakupan pengujian pada kode yang dimodifikasi, dan menghasilkan laporan dalam format Markdown. Gunakan saat meninjau PR, commit, atau diff untuk mendeteksi kerentanan keamanan, memeriksa apakah suatu perubahan kembali menimbulkan bug yang sebelumnya telah diperbaiki, menanyakan hal lain apa saja yang mungkin terganggu akibat perubahan tersebut, atau menemukan kode yang dimodifikasi mana saja yang tidak memiliki pengujian yang mencakupnya."
+ },
+ "domain-modeling": {
+  "source": "en",
+  "en": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+  "id": "Bangun dan sempurnakan model domain suatu proyek. Gunakan saat membahas terminologi basis kode, menulis atau mengedit berkas GLOSSARY.md, atau merekam atau mengedit ADR."
+ },
+ "drawio-skill": {
+  "source": "en",
+  "en": "Create and edit draw.io/diagrams.net diagrams as editable `.drawio` files. Covers architecture, UML/ERD/sequence, BPMN, network, and swimlane views authored from a description or converted from code, IaC, SQL, and API schemas, plus sync, query, test, review, export, and publish of existing diagrams. Use when the user asks for draw.io/diagrams.net or an editable diagram; prefer Mermaid/PlantUML when diagrams-as-code is enough.",
+  "id": "Buat dan edit diagram draw.io/diagrams.net sebagai berkas `.drawio` yang dapat diedit. Mencakup tampilan arsitektur, UML/ERD/urutan, BPMN, jaringan, dan swimlane yang dibuat berdasarkan deskripsi atau dikonversi dari kode, IaC, SQL, dan skema API, serta sinkronisasi, kueri, pengujian, peninjauan, ekspor, dan publikasi diagram yang sudah ada. Gunakan fitur ini ketika pengguna meminta diagram \"draw.io/diagrams.net\" atau diagram yang dapat diedit; gunakan Mermaid/PlantUML jika diagram-as-code sudah cukup."
+ },
+ "explain-interface": {
+  "source": "en",
+  "en": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot.",
+  "id": "Menjelaskan bagaimana sebuah situs web, efek visual, atau animasi dibuat, berdasarkan URL yang aktif atau tangkapan layar."
+ },
+ "git-workflow": {
+  "source": "en",
+  "en": "Guided git workflows: prepare PRs, clean up branches, resolve merge conflicts, handle monorepo tags, squash-and-merge patterns. Use when asked to prepare a PR, clean branches, resolve conflicts, or tag a release.",
+  "id": "Alur kerja Git yang dipandu: menyiapkan PR, membersihkan cabang, menyelesaikan konflik penggabungan, mengelola tag pada monorepo, serta pola \"squash-and-merge\". Gunakan saat diminta untuk menyiapkan PR, membersihkan cabang, menyelesaikan konflik, atau memberi tag pada rilis."
+ },
+ "grill-me": {
+  "source": "en",
+  "en": "A relentless interview to sharpen a plan or design.",
+  "id": "Wawancara yang intensif untuk menyempurnakan suatu rencana atau desain."
+ },
+ "grill-with-docs": {
+  "source": "en",
+  "en": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+  "id": "Wawancara yang intensif untuk menyempurnakan suatu rencana atau desain, yang sekaligus menghasilkan dokumen-dokumen (ADR dan glosarium) seiring berjalannya proses."
+ },
+ "grilling": {
+  "source": "en",
+  "en": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+  "id": "Tanyai pengguna tanpa henti mengenai suatu rencana, keputusan, atau ide. Gunakan fitur ini ketika pengguna ingin menguji ketahanan pemikirannya, atau saat pengguna menggunakan frasa pemicu 'grill'."
+ },
+ "handoff": {
+  "source": "en",
+  "en": "Compact the current conversation into a handoff document for another agent to pick up.",
+  "id": "Rangkum percakapan saat ini ke dalam dokumen serah terima agar dapat dilanjutkan oleh agen lain."
+ },
+ "hermes_run_stop": {
+  "source": "en",
+  "en": "- Repeat the run name and the work it covers back to the user before you stop anything.",
+  "id": "- Ulangi nama proses dan tugas yang dilakukannya kepada pengguna sebelum Anda menghentikan apa pun."
+ },
+ "humanizer-id": {
+  "source": "en",
+  "en": "Use when editing Indonesian prose. Preserve meaning.",
+  "id": "Gunakan saat mengedit prosa berbahasa Indonesia. Pertahankan maknanya."
+ },
+ "humanizer-id-diksi-istilah": {
+  "source": "en",
+  "en": "Use when fixing diksi, pleonasme, dan padanan istilah.",
+  "id": "Gunakan saat memperbaiki diksi, pleonasme, dan padanan istilah."
+ },
+ "humanizer-id-ejaan-morfologi": {
+  "source": "en",
+  "en": "Use when fixing ejaan, morfologi, dan bentuk baku Indonesia.",
+  "id": "Gunakan saat memperbaiki ejaan, morfologi, dan bentuk baku bahasa Indonesia."
+ },
+ "humanizer-id-esai-konten-digital": {
+  "source": "en",
+  "en": "Use when editing Indonesian essays, blog posts, newsletters, LinkedIn/social thought leadership, presentation slides, or web/digital content.",
+  "id": "Gunakan saat mengedit esai dalam bahasa Indonesia, postingan blog, buletin, konten kepemimpinan pemikiran di LinkedIn/media sosial, slide presentasi, atau konten web/digital."
+ },
+ "humanizer-id-jurnalistik-media": {
+  "source": "en",
+  "en": "Use when editing Indonesian news, opinion articles, feature essays, or press releases.",
+  "id": "Gunakan saat mengedit berita, artikel opini, esai khusus, atau siaran pers berbahasa Indonesia."
+ },
+ "humanizer-id-sintaksis": {
+  "source": "en",
+  "en": "Use when fixing sintaksis & kalimat efektif Indonesia.",
+  "id": "Gunakan saat memperbaiki tata bahasa dan menyusun kalimat yang efektif dalam bahasa Indonesia."
+ },
+ "humanizer-id-teknis-it": {
+  "source": "en",
+  "en": "Use when auditing or editing Indonesian technical documentation, software engineering docs, IT proposals, READMEs, RFCs, or computer science/engineering papers.",
+  "id": "Gunakan saat melakukan audit atau mengedit dokumentasi teknis berbahasa Indonesia, dokumen rekayasa perangkat lunak, proposal TI, berkas README, RFC, atau makalah ilmu komputer/teknik."
+ },
+ "humanizer-id-terjemahan-lokalisasi": {
+  "source": "en",
+  "en": "Use when editing Indonesian translations, localized software UI/UX copy, bilingual documents, or terminology-heavy adaptations from English.",
+  "id": "Gunakan saat mengedit terjemahan bahasa Indonesia, teks antarmuka pengguna (UI) dan pengalaman pengguna (UX) perangkat lunak yang telah dilokalkan, dokumen dwibahasa, atau adaptasi dari bahasa Inggris yang sarat dengan terminologi."
+ },
+ "humanizer-id-wacana-retorika": {
+  "source": "en",
+  "en": "Use when fixing kohesi paragraf & retorika naskah.",
+  "id": "Gunakan saat memperbaiki kohesi paragraf dan gaya bahasa naskah."
+ },
+ "impeccable": {
+  "source": "en",
+  "en": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks.",
+  "id": "Digunakan ketika pengguna ingin merancang, mendesain ulang, membentuk, mengkritik, mengaudit, menyempurnakan, menyederhanakan, memperkuat, menganimasikan, atau meningkatkan antarmuka frontend dengan cara lain: situs web, halaman arahan, dasbor, antarmuka pengguna produk, komponen, formulir, pengaturan, proses orientasi pengguna, keadaan kosong, serta layar asli iOS atau Android. Mengelola tinjauan UX, hierarki, tata letak, tipografi, warna, gerakan, teks UX, aksesibilitas, perilaku responsif, kasus tepi, serta mendokumentasikan sistem desain (DESIGN.md, token). Juga berguna untuk membuat antarmuka yang monoton menjadi lebih mencolok, antarmuka yang mencolok menjadi lebih tenang, atau menciptakan efek visual yang ambisius. Tidak dimaksudkan untuk tugas-tugas yang hanya berkaitan dengan backend atau non-UI."
+ },
+ "implement": {
+  "source": "en",
+  "en": "Implement a piece of work based on a spec or set of tickets.",
+  "id": "Melaksanakan suatu pekerjaan berdasarkan spesifikasi atau serangkaian tiket."
+ },
+ "implement-spec": {
+  "source": "en",
+  "en": "Implement the result of /to-spec and /to-tickets in code.",
+  "id": "Terapkan hasil dari /to-spec dan /to-tickets ke dalam kode."
+ },
+ "improve-codebase-architecture": {
+  "source": "en",
+  "en": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+  "id": "Pindai basis kode untuk mengidentifikasi peluang pengembangan lebih lanjut, sajikan hasilnya dalam bentuk laporan HTML visual, lalu teliti secara mendalam opsi mana pun yang Anda pilih."
+ },
+ "interface-review": {
+  "source": "en",
+  "en": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.",
+  "id": "Meninjau sebuah cabang, permintaan penggabungan, atau perubahan yang belum disimpan untuk mengidentifikasi masalah antarmuka yang ditimbulkannya atau yang kembali muncul, mencakup aksesibilitas, tata letak, penulisan, tipografi, warna, antarmuka pengguna, dan animasi."
+ },
+ "js_animation_to_video": {
+  "source": "en",
+  "en": "- Ask the user for the image or video to animate and agree the duration, the frame size and the orientation before you write code.",
+  "id": "- Mintalah pengguna untuk menyediakan gambar atau video yang akan dianimasikan, serta sepakati durasi, ukuran bingkai, dan orientasinya sebelum Anda mulai menulis kode."
+ },
+ "live_site_role_verification": {
+  "source": "en",
+  "en": "- List every role the change can touch before you deploy, including anonymous visitors, regular users, the owner or admin, and any special session shape such as an admin login with no username.",
+  "id": "- Buatlah daftar semua peran yang mungkin terpengaruh oleh perubahan tersebut sebelum Anda menerapkan perubahan tersebut, termasuk pengunjung anonim, pengguna biasa, pemilik atau admin, serta bentuk sesi khusus apa pun, seperti login admin tanpa nama pengguna."
+ },
+ "loop-me": {
+  "source": "en",
+  "en": "Grill me about specs for the workflows I want to build, within this workspace.",
+  "id": "Tanyakan saja kepada saya mengenai spesifikasi alur kerja yang ingin saya buat di ruang kerja ini."
+ },
+ "makefun_bounty_entry": {
+  "source": "en",
+  "en": "- Before writing bounty code, configuration, or commands that use an outside library, framework, SDK, API, CLI tool, or cloud service, and before stating facts about its API, options, defaults, limits, or version, check Context7 first through the `custom.context7` connector (read `~/workspace/custom-connectors/custom.context7/CONNECTOR.md`): `search-docs` in the REST helper for a one-call lookup, or `resolve-library-id` then `query-docs` in the MCP helper when the source or version must be exact, one concept per call, with `version` when the project pins one. This is the user's order of 23 December 2026: make.fun bounty work must also use Context7. Put this rule in every bounty builder brief that touches an outside API. Skip only general concepts, basic language syntax, edits using APIs already in the code, documentation already fetched, and ordinary shell or git commands. Save the free quota: reuse IDs and results already fetched in the same conversation, at most 3 calls per question. If Context7 is unavailable, returns nothing, or errors, continue without it and say what went unchecked.",
+  "id": "- Sebelum menulis kode bounty, konfigurasi, atau perintah yang menggunakan pustaka, kerangka kerja, SDK, API, alat CLI, atau layanan cloud pihak ketiga, dan sebelum menyebutkan fakta mengenai API, opsi, nilai default, batasan, atau versinya, periksa terlebih dahulu Context7 melalui konektor `custom.context7` (baca `~/workspace/custom-connectors/custom.context7/CONNECTOR.md`): Gunakan `search-docs` di helper REST untuk pencarian satu panggilan, atau `resolve-library-id` lalu `query-docs` di helper MCP ketika sumber atau versinya harus tepat, satu konsep per panggilan, dengan `version` jika proyek telah menetapkan versi tertentu. Ini adalah perintah pengguna tanggal 23 Desember 2026: pekerjaan bounty make.fun juga harus menggunakan Context7. Masukkan aturan ini ke dalam setiap brief pembuat bounty yang melibatkan API eksternal. Kecualikan hanya konsep umum, sintaks bahasa dasar, pengeditan menggunakan API yang sudah ada dalam kode, dokumentasi yang sudah diambil, serta perintah shell atau git biasa. Hemat kuota gratis: gunakan kembali ID dan hasil yang sudah diambil dalam percakapan yang sama, maksimal 3 panggilan per pertanyaan. Jika Context7 tidak tersedia, tidak mengembalikan hasil apa pun, atau mengalami kesalahan, lanjutkan tanpa Context7 dan sebutkan apa yang tidak diperiksa."
+ },
+ "mcp-builder": {
+  "source": "en",
+  "en": "Guide for creating high-quality Muse custom connectors that let Muse interact with external services through well-designed tools. Use when connecting a service Muse does not bundle, or when designing the tool surface of a custom connector for an external API or service. Adapted from Anthropic's MCP builder skill, retargeted from MCP servers to Muse's custom connector format.",
+  "id": "Panduan untuk membuat konektor khusus Muse berkualitas tinggi yang memungkinkan Muse berinteraksi dengan layanan eksternal melalui alat yang dirancang dengan baik. Gunakan panduan ini saat menghubungkan layanan yang tidak disertakan dalam paket Muse, atau saat merancang antarmuka alat untuk konektor khusus yang terhubung ke API atau layanan eksternal. Diadaptasi dari fitur MCP Builder milik Anthropic, yang telah disesuaikan dari server MCP ke format konektor khusus Muse."
+ },
+ "memory-design": {
+  "source": "en",
+  "en": "Design memory for an LLM agent — what to keep, where to keep it, and when memory hurts more than it helps. Use when the user is adding memory to an agent and mentions short-term memory, long-term memory, episodic, semantic, conversation history, summary memory, vector memory, memory store, mem0, Letta, MemGPT, or asks \"should this agent remember?\" / \"why is the agent recalling the wrong thing?\".",
+  "id": "Desain memori untuk agen LLM — apa yang harus disimpan, di mana menyimpannya, dan kapan memori justru lebih merugikan daripada membantu. Gunakan saat pengguna sedang menambahkan memori ke agen dan menyebutkan memori jangka pendek, memori jangka panjang, memori episodik, memori semantik, riwayat percakapan, memori ringkasan, memori vektor, penyimpanan memori, mem0, Letta, MemGPT, atau bertanya \"haruskah agen ini mengingatnya?\" / \"mengapa agen ini mengingat hal yang salah?\"."
+ },
+ "modern-python": {
+  "source": "en",
+  "en": "Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black.",
+  "id": "Mengonfigurasi proyek Python dengan alat-alat modern (uv, ruff, ty). Gunakan saat membuat proyek, menulis skrip mandiri, atau beralih dari pip/Poetry/mypy/black."
+ },
+ "muse_recon_tools": {
+  "source": "en",
+  "en": "- Export `HTTP_PROXY` and `HTTPS_PROXY` in the shell before you run any network recon tool, because Go tools such as nuclei and httpx hang without them in this VM.",
+  "id": "- Ekspor variabel `HTTP_PROXY` dan `HTTPS_PROXY` di shell sebelum Anda menjalankan alat pengintaian jaringan apa pun, karena alat-alat Go seperti nuclei dan httpx akan macet jika variabel-variabel tersebut tidak ada di VM ini."
+ },
+ "nazuaf_seo_check": {
+  "source": "en",
+  "en": "- List the posts published today in Indonesian and in English through the WordPress Direct connector, and work from that list.",
+  "id": "- Buat daftar postingan yang diterbitkan hari ini dalam bahasa Indonesia dan bahasa Inggris melalui konektor WordPress Direct, lalu kerjakan berdasarkan daftar tersebut."
+ },
+ "oauth_approval_delivery": {
+  "source": "en",
+  "en": "This amendment corrects custom_connector_setup for phone OAuth approval. The base skill still supplies the connection method.",
+  "id": "Amandemen ini memperbaiki `custom_connector_setup` untuk persetujuan OAuth melalui telepon. Skill dasar tetap menyediakan metode koneksi tersebut."
+ },
+ "observability-and-instrumentation": {
+  "source": "en",
+  "en": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works. Use when production issues are reported but you can't tell what happened from the available data.",
+  "id": "Tambahkan kode pemantauan agar perilaku sistem di lingkungan produksi dapat dipantau dan didiagnosis. Gunakan saat menambahkan pencatatan (logging), metrik, pelacakan (tracing), atau pemberitahuan (alerting). Gunakan saat merilis fitur apa pun yang berjalan di lingkungan produksi dan Anda memerlukan bukti bahwa fitur tersebut berfungsi. Gunakan saat masalah di lingkungan produksi dilaporkan, tetapi Anda tidak dapat mengetahui apa yang terjadi berdasarkan data yang tersedia."
+ },
+ "parallel_subagent_supervision": {
+  "source": "en",
+  "en": "- Record the start time, the scope, and the expected finish for each worker before you spawn it, so you can tell a slow track from a stuck one.",
+  "id": "- Catat waktu mulai, cakupan, dan perkiraan waktu selesai untuk setiap pekerja sebelum Anda menjalankannya, sehingga Anda dapat membedakan antara proses yang lambat dengan yang macet."
+ },
+ "perfect-docs": {
+  "source": "en",
+  "en": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+  "id": "Kondisi ideal untuk situs dokumentasi perpustakaan: panduan cepat, Bagian Belajar, Panduan, dan Referensi; satu halaman utama untuk setiap topik; konsep-konsep diajarkan sesuai urutan grafik pembelajaran; setiap contoh kode telah diverifikasi berdasarkan kode sumber; setiap opsi ekspor tercakup; tautan silang yang ketat; serta pengalihan untuk setiap URL yang dipindahkan. Gunakan saat menulis, merestrukturisasi, atau mengaudit situs dokumentasi; menentukan tempat yang tepat untuk sebuah bagian dokumentasi; atau menambahkan mekanisme pemeriksaan yang memastikan dokumentasi tetap sesuai dengan kode."
+ },
+ "ponytail": {
+  "source": "en",
+  "en": "Lazy senior dev mode for Muse: the smallest change that fully solves a coding task, plus review, audit, and shortcut-debt modes. Use for coding, bug fixes, refactoring, code review, or repo audit, and whenever the user says ponytail.",
+  "id": "Mode pengembang senior yang praktis untuk Muse: perubahan terkecil yang sepenuhnya menyelesaikan tugas pemrograman, ditambah mode tinjauan, audit, dan utang pintasan. Gunakan untuk pemrograman, perbaikan bug, refaktoring, tinjauan kode, atau audit repositori, dan kapan pun pengguna menyebut kata “ponytail”."
+ },
+ "porting-rust-batch": {
+  "source": "id",
+  "en": "Gradually port JS/Vue applications to Rust batch by batch using a parallel agent, run parity tests based on the original JS tests, perform Cargo verification and CI checks, and commit and push each batch. Use this process when a user requests a port to Rust, to continue batch porting, or to convert a repository to full Rust.",
+  "id": "Porting bertahap aplikasi JS/Vue ke Rust batch demi batch dengan agen paralel, parity tests dari test JS asli, verifikasi cargo dan CI, commit dan push tiap batch. Gunakan saat pengguna meminta porting ke Rust, melanjutkan batch porting, atau mengubah repo menjadi full Rust."
+ },
+ "pr": {
+  "source": "en",
+  "en": "Use when writing a PR body.",
+  "id": "Gunakan saat menulis isi PR."
+ },
+ "prompt-injection-defense": {
+  "source": "en",
+  "en": "Defend an LLM agent against prompt injection — direct, indirect, tool-result, and document-borne. Use when the user is building an agent that reads untrusted content (web pages, emails, documents, tool outputs) or exposes user-provided text to a downstream agent, and mentions prompt injection, indirect injection, jailbreak via document, tool-result injection, untrusted input, instruction override, or asks \"how do I stop the agent from following injected instructions?\" / \"is RAG safe from injection?\".",
+  "id": "Lindungi agen LLM dari injeksi prompt — baik yang langsung, tidak langsung, hasil alat, maupun yang berasal dari dokumen. Gunakan saat pengguna sedang membangun agen yang membaca konten yang tidak tepercaya (halaman web, email, dokumen, hasil alat) atau mengekspos teks yang disediakan pengguna ke agen hilir, dan menyebutkan injeksi prompt, injeksi tidak langsung, jailbreak melalui dokumen, injeksi hasil alat, masukan yang tidak tepercaya, penggantian instruksi, atau bertanya \"bagaimana cara mencegah agen mengikuti instruksi yang disuntikkan?\" / \"apakah RAG aman dari injeksi?\"."
+ },
+ "property-based-testing": {
+  "source": "en",
+  "en": "Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. Use whenever tests should cover a whole input domain instead of a hand-picked list of examples: encode/decode and serialize/deserialize pairs, parsers, canonicalizers and normalizers, validators, numeric and Decimal types, comparators and sort order, data structures, and smart-contract state invariants. Also use when adding cases to an existing @given, fast-check, or proptest suite, when judging whether existing property tests assert anything real, and when a generator has shrunk a counterexample and you need to tell a wrong property from a genuine bug. Not for coverage-guided binary fuzzing (libFuzzer, AFL), mutation-testing campaigns, static analysis, benchmarking, or end-to-end UI tests.",
+  "id": "Menulis, meninjau, dan memperbaiki kesalahan pada pengujian berbasis properti — Hypothesis, fast-check, proptest, jqwik, rapid, serta Echidna atau Medusa untuk invarian Solidity. Gunakan setiap kali pengujian harus mencakup seluruh domain input, bukan sekadar daftar contoh yang dipilih secara manual: pasangan enkode/dekode dan serialisasi/deserialisasi, parser, kanonikator, dan normalisator, validator, tipe numerik dan Decimal, komparator dan urutan penyortiran, struktur data, serta invarian status kontrak pintar. Gunakan juga saat menambahkan kasus ke rangkaian @given, fast-check, atau proptest yang sudah ada, saat menilai apakah uji properti yang ada benar-benar menguji sesuatu yang nyata, dan saat generator telah mempersempit contoh kontra dan Anda perlu membedakan antara properti yang salah dengan bug yang sebenarnya. Tidak untuk fuzzing biner yang dipandu cakupan (libFuzzer, AFL), kampanye pengujian mutasi, analisis statis, pengujian kinerja, atau uji antarmuka pengguna (UI) end-to-end."
+ },
+ "prototype": {
+  "source": "en",
+  "en": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+  "id": "Buatlah prototipe sementara untuk menjawab pertanyaan desain. Gunakan metode ini ketika pengguna ingin memastikan apakah model keadaan atau logika sudah tepat, atau untuk mengeksplorasi seperti apa tampilan antarmuka pengguna (UI) seharusnya."
+ },
+ "python-testing-patterns": {
+  "source": "en",
+  "en": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.",
+  "id": "Terapkan strategi pengujian yang komprehensif dengan pytest, fixture, mocking, dan pengembangan berbasis pengujian (test-driven development). Gunakan strategi ini saat menulis pengujian Python, menyiapkan rangkaian pengujian, atau menerapkan praktik terbaik dalam pengujian."
+ },
+ "react-best-practices": {
+  "source": "en",
+  "en": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
+  "id": "Panduan pengoptimalan kinerja React dan Next.js dari Tim Teknik Vercel. Skill ini sebaiknya digunakan saat menulis, meninjau, atau melakukan refactoring kode React/Next.js untuk memastikan penerapan pola kinerja yang optimal. Panduan ini berlaku untuk tugas-tugas yang melibatkan komponen React, halaman Next.js, pengambilan data, pengoptimalan bundel, atau peningkatan kinerja."
+ },
+ "react-native-guidelines": {
+  "source": "en",
+  "en": "React Native and Expo best practices for building performant mobile apps. Use when building React Native components, optimizing list performance, implementing animations, or working with native modules. Triggers on tasks involving React Native, Expo, mobile performance, or native platform APIs.",
+  "id": "Praktik terbaik React Native dan Expo untuk mengembangkan aplikasi seluler yang berkinerja tinggi. Gunakan saat membuat komponen React Native, mengoptimalkan kinerja daftar, menerapkan animasi, atau bekerja dengan modul native. Memicu tugas-tugas yang berkaitan dengan React Native, Expo, kinerja seluler, atau API platform native."
+ },
+ "react-view-transitions": {
+  "source": "en",
+  "en": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element animations, animate enter/exit of components, animate list reorder, implement directional (forward/back) navigation animations, or integrate view transitions in Next.js. Also use when the user mentions view transitions, `startViewTransition`, `ViewTransition`, transition types, or asks about animating between UI states in React without third-party animation libraries.",
+  "id": "Panduan untuk menerapkan animasi yang halus dan terasa seperti aplikasi asli menggunakan API View Transition React (komponen `<ViewTransition>`, `addTransitionType`, dan pseudo-elemen transisi tampilan CSS). Gunakan skill ini setiap kali pengguna ingin menambahkan transisi halaman, menganimasikan perubahan rute, membuat animasi elemen bersama, menganimasikan masuk/keluar komponen, menganimasikan pengurutan ulang daftar, menerapkan animasi navigasi arah (maju/mundur), atau mengintegrasikan transisi tampilan di Next.js. Gunakan juga ketika pengguna menyebutkan transisi tampilan, `startViewTransition`, `ViewTransition`, jenis transisi, atau bertanya tentang menganimasikan peralihan antar status UI di React tanpa pustaka animasi pihak ketiga."
+ },
+ "remotion-best-practices": {
+  "source": "en",
+  "en": "Router for all Remotion skills",
+  "id": "Router untuk semua skill Remotion"
+ },
+ "repo-malware-scan": {
+  "source": "id",
+  "en": "Use this when checking a code repository for malware, backdoors, data theft, leaked secrets, or suspicious anomalies—before the repository is used, cloned, installed, or merged. Also use it when there are commits, pull requests, or new dependencies that seem unusual.",
+  "id": "Gunakan saat memeriksa repository kode untuk malware, backdoor, pencurian data, secret bocor, atau anomali mencurigakan, sebelum repo itu dipakai, di-clone, di-install, atau di-merge. Juga saat ada commit, PR, atau dependensi baru yang terlihat aneh."
+ },
+ "research": {
+  "source": "en",
+  "en": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+  "id": "Selidiki suatu pertanyaan dengan mengacu pada sumber primer yang sangat tepercaya, lalu simpan hasilnya sebagai berkas Markdown di repositori. Gunakan fitur ini ketika pengguna ingin suatu topik diteliti, dokumen atau informasi API dikumpulkan, atau pekerjaan menelusuri sumber informasi diserahkan kepada agen latar belakang."
+ },
+ "retro": {
+  "source": "en",
+  "en": "Conduct a retrospective on a coding session.",
+  "id": "Lakukan evaluasi retrospektif terhadap sesi pemrograman."
+ },
+ "security-and-hardening": {
+  "source": "en",
+  "en": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.",
+  "id": "Memperkuat kode agar tahan terhadap kerentanan. Gunakan saat mengaudit penangan input untuk mendeteksi kerentanan, saat menangani input pengguna, otentikasi, penyimpanan data, atau integrasi eksternal, atau saat memeriksa apakah alur login aman berdasarkan OWASP Top Ten. Gunakan saat mengembangkan fitur apa pun yang menerima data yang tidak tepercaya, mengelola sesi pengguna atau cookie sesi, atau berinteraksi dengan layanan pihak ketiga. Gunakan saat mengaudit dependensi untuk mencari kerentanan yang diketahui, memilah temuan audit pengelola paket, atau menilai risiko rantai pasokan dalam paket baru. Gunakan saat data pribadi atau kepatuhan privasi (GDPR, CCPA) terlibat."
+ },
+ "self-learning": {
+  "source": "id",
+  "en": "Use this when a user asks Muse to self-learn, learn on its own, or create its own skills; when a user corrects Muse; when a task fails, gets stuck, or repeats two or more times; when Muse identifies gaps in a task that’s currently in progress; and when a task is completed with lessons that will be useful in the next session.",
+  "id": "Gunakan saat pengguna meminta Muse self-learning, belajar sendiri, atau membuat skill sendiri; saat pengguna mengoreksi Muse; saat sebuah pekerjaan gagal, macet, atau berulang dua kali atau lebih; saat Muse menemukan lubang dari pekerjaan yang sedang berjalan; dan saat pekerjaan selesai dengan pelajaran yang akan berguna lagi di sesi berikutnya."
+ },
+ "sensitive_backup_hosting": {
+  "source": "en",
+  "en": "This amendment corrects file_hosting for backups and archives whose contents can carry secrets. The base skill still supplies the choice of host and the general sharing rules.",
+  "id": "Amandemen ini memperbaiki pengaturan `file_hosting` untuk cadangan dan arsip yang isinya mungkin berisi informasi rahasia. Skill dasar tetap menyediakan pilihan penyedia layanan dan aturan berbagi secara umum."
+ },
+ "setup-matt-pocock-skills": {
+  "source": "en",
+  "en": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+  "id": "Konfigurasikan repositori ini untuk skill teknik: atur pelacak masalahnya, kosakata label triase, dan tata letak dokumentasi domain. Jalankan sekali sebelum menggunakan skill teknik lainnya untuk pertama kalinya."
+ },
+ "skill-retro": {
+  "source": "id",
+  "en": "Use this when users request a retrospective, a review, a periodic review, or an audit of Muse’s work patterns; when the same correction appears three times; when skill sets seem to overlap or become bloated; and after a major project is completed and it’s necessary to examine recurring patterns of failure, costs, and lessons learned.",
+  "id": "Gunakan saat pengguna meminta retro, retrospeksi, peninjauan berkala, atau audit pola kerja Muse; saat koreksi yang sama muncul tiga kali; saat koleksi skill terasa tumpang tindih atau membengkak; dan sesudah proyek besar selesai dan perlu dilihat pola kegagalan, biaya, dan pelajaran yang berulang."
+ },
+ "skillspector": {
+  "source": "id",
+  "en": "Use this when reviewing an AI skill (a folder containing `SKILL.md` and a script) before installing it, especially skills from other people’s GitHub repositories. Also use it when a user asks if a skill is safe to install.",
+  "id": "Gunakan saat memeriksa skill AI (folder berisi `SKILL.md` + skrip) sebelum dipasang, terutama skill dari repo GitHub orang lain. Juga saat pengguna bertanya apakah sebuah skill aman dipasang."
+ },
+ "state-machine": {
+  "source": "en",
+  "en": "Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state.",
+  "id": "Menampilkan setiap status dari komponen yang Anda pilih pada halaman sementara, lengkap dengan data tiruan dan tombol pengalih, sehingga Anda dapat mengerjakan setiap statusnya."
+ },
+ "subject_only_video_crop": {
+  "source": "en",
+  "en": "- Confirm who or what the subject is, whether segments without the subject are dropped, and whether cutaways, overlays, logos and other people count as leakage to remove.",
+  "id": "- Pastikan siapa atau apa subjeknya, apakah segmen yang tidak menampilkan subjek tersebut dihilangkan, dan apakah adegan sampingan, overlay, logo, serta orang lain termasuk dalam bagian yang harus dihilangkan."
+ },
+ "superpowers": {
+  "source": "id",
+  "en": "Use this skill whenever a user asks you to build, create, repair, or plan something new. Review the relevant superpowers before responding or taking action, including before asking for clarification.",
+  "id": "Gunakan skill ini setiap kali pengguna meminta membangun, membuat, memperbaiki, atau merencanakan sesuatu yang baru. Baca skill superpowers yang relevan sebelum menjawab atau bertindak, termasuk sebelum bertanya klarifikasi."
+ },
+ "superpowers_brainstorming": {
+  "source": "id",
+  "en": "Use this before any creative work: creating features, building components, adding functionality, changing behavior, or planning something new—whether in software or beyond (articles, web pages, events, business plans). Use it before writing any code or content.",
+  "id": "Gunakan sebelum pekerjaan kreatif apa pun: membuat fitur, membangun komponen, menambah fungsi, mengubah perilaku, atau merencanakan sesuatu yang baru, di software maupun di luar itu (artikel, halaman, acara, rencana bisnis). Pakai sebelum menulis kode atau konten apa pun."
+ },
+ "superpowers_code_review": {
+  "source": "id",
+  "en": "Use this when completing tasks, finishing major features, before merging, when you’re stuck and need a fresh perspective, before refactoring, and after fixing a complex bug. Also, when receiving feedback from any review, before implementing the suggestions.",
+  "id": "Gunakan saat menyelesaikan tugas, menyelesaikan fitur besar, sebelum merge, saat mentok dan butuh sudut pandang baru, sebelum refactoring, dan setelah memperbaiki bug yang rumit. Juga saat menerima feedback review apa pun, sebelum menerapkan sarannya."
+ },
+ "superpowers_debugging": {
+  "source": "id",
+  "en": "Use this when you find a bug, a test failure, or any unexpected behavior, before proposing a fix. Use it especially when you're pressed for time, when a \"quick fix\" seems obvious, when you've already tried several fixes, or when previous fixes didn't work.",
+  "id": "Gunakan saat menemukan bug, kegagalan tes, atau perilaku yang tidak diharapkan apa pun, sebelum mengusulkan perbaikan. Pakai terutama saat tertekan waktu, saat \"satu perbaikan cepat\" terlihat jelas, saat sudah mencoba beberapa perbaikan, atau saat perbaikan sebelumnya tidak jalan."
+ },
+ "superpowers_subagents": {
+  "source": "id",
+  "en": "Use this when executing an implementation plan whose tasks are mostly independent. Choose either subagent mode (one new subagent per task, with a review for each task) or inline mode (complete the tasks yourself in this session, with a single review at the end).",
+  "id": "Gunakan saat menjalankan rencana implementasi yang tugas-tugasnya sebagian besar independen. Pilih mode subagen (satu subagen baru per tugas, review tiap tugas) atau mode inline (kerjakan sendiri di sesi ini, satu review di akhir)."
+ },
+ "superpowers_tdd": {
+  "source": "id",
+  "en": "Use this when implementing any feature or bug fix, before writing the implementation code. Also use it when refactoring and changing behavior.",
+  "id": "Gunakan saat mengimplementasikan fitur atau bugfix apa pun, sebelum menulis kode implementasi. Juga saat refactoring dan perubahan perilaku."
+ },
+ "superpowers_verification": {
+  "source": "id",
+  "en": "Use this when you’re about to declare that a task is complete, fixed, or approved—before committing, before creating a pull request, and before moving on to the next task. Always provide proof before making a claim.",
+  "id": "Gunakan saat akan mengaku pekerjaan selesai, diperbaiki, atau lolos, sebelum commit, sebelum membuat PR, dan sebelum pindah ke tugas berikutnya. Bukti sebelum klaim, selalu."
+ },
+ "superpowers_worktrees": {
+  "source": "id",
+  "en": "Use this when starting work on a feature that requires isolation from the current workspace, or before executing an implementation plan. Ensure you have an isolated workspace: detect it first, use a separate branch, and verify a clean baseline.",
+  "id": "Gunakan saat memulai pekerjaan fitur yang butuh isolasi dari workspace saat ini, atau sebelum menjalankan rencana implementasi. Pastikan ada workspace terisolasi: deteksi dulu, pakai branch terpisah, verifikasi baseline bersih."
+ },
+ "superpowers_writing_plans": {
+  "source": "id",
+  "en": "Use this when there are specifications or requirements for a multi-step task, before touching the code or content. Write an implementation plan for those who have not yet seen the codebase or these specifications.",
+  "id": "Gunakan saat ada spesifikasi atau persyaratan untuk tugas multi-langkah, sebelum menyentuh kode atau konten. Tulis rencana implementasi untuk pelaksana yang belum melihat codebase atau spesifikasi ini."
+ },
+ "superpowers_writing_skills": {
+  "source": "id",
+  "en": "Use this when creating a new skill, editing an existing skill, or verifying that a skill works before using it. Writing skills is TDD applied to process documentation.",
+  "id": "Gunakan saat membuat skill baru, mengedit skill yang sudah ada, atau memverifikasi skill bekerja sebelum dipakai. Menulis skill adalah TDD yang diterapkan pada dokumentasi proses."
+ },
+ "supply-chain-risk-auditor": {
+  "source": "en",
+  "en": "Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived upstreams, npm publisher concentration, and install-time script execution. Use when asked to audit dependencies, assess supply-chain or third-party package risk, or review a dependency tree before an engagement.",
+  "id": "Memeriksa ketergantungan proyek terkait risiko rantai pasokan: saran yang disesuaikan dengan versi untuk ketergantungan langsung dan seluruh pohon lockfile, proyek hulu yang ditinggalkan atau diarsipkan, konsentrasi penerbit npm, serta eksekusi skrip saat instalasi. Gunakan saat diminta untuk memeriksa ketergantungan, menilai risiko rantai pasokan atau paket pihak ketiga, atau meninjau pohon ketergantungan sebelum memulai suatu proyek."
+ },
+ "tdd": {
+  "source": "en",
+  "en": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+  "id": "Pengembangan berbasis pengujian. Gunakan metode ini jika pengguna ingin mengembangkan fitur atau memperbaiki bug dengan pendekatan \"pengujian terlebih dahulu\", menyebut konsep \"red-green-refactor\", atau menginginkan pengujian integrasi."
+ },
+ "teach": {
+  "source": "en",
+  "en": "Teach the user a new skill or concept, within this workspace.",
+  "id": "Ajarkan pengguna skill atau konsep baru di dalam ruang kerja ini."
+ },
+ "to-questionnaire": {
+  "source": "en",
+  "en": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+  "id": "Ubah keputusan yang belum bisa Anda jawab sepenuhnya menjadi kuesioner yang bisa diisi oleh orang lain."
+ },
+ "to-spec": {
+  "source": "en",
+  "en": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+  "id": "Ubah percakapan saat ini menjadi spesifikasi dan publikasikan ke sistem pelacakan masalah proyek: tanpa wawancara, cukup rangkuman dari apa yang sudah Anda diskusikan."
+ },
+ "to-tickets": {
+  "source": "en",
+  "en": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+  "id": "Pecah sebuah rencana, spesifikasi, atau percakapan saat ini menjadi serangkaian tiket tracer-bullet, di mana masing-masing tiket mencantumkan hubungan yang menghalangi (blocking edges), lalu dipublikasikan ke pelacak yang telah dikonfigurasi (hubungan tersebut berupa teks dalam satu berkas per tiket secara lokal, atau tautan penghalang bawaan pada pelacak yang sebenarnya)."
+ },
+ "transitions-dev": {
+  "source": "en",
+  "en": "Production-ready CSS transitions for web apps. Use when implementing notification badges, dropdowns, modals, panel reveals, page transitions, card resizes, number pop-ins, subtle number changes, text swaps, icon swaps, success checks, avatar group hovers, error state shakes, search/input clear, skeleton loaders, shimmer text, sliding tabs, tooltips, staggered text reveals, card hover tilt, plus-to-menu morph, accordions, toasts, like buttons, learn-more hovers, checkbox checks, spinning counters, toggles, AI thinking states, reasoning streams, streaming text, matrix dot loaders, banner stacking, button press and loading states, focus rings, floating labels, radios, drawers and sheets, progress bars, spinners, chips, list row enter and exit, carousels, pagination, file dropzones, rating stars, copy to clipboard, or table sort reorder. Triggers on \"add a transition\", \"animate the dropdown\", \"make the modal open smoothly\", \"swap icon\", \"page slide\", \"stagger animation\", \"open / close transition\", \"make it animate\", \"fade between\", \"success animation\", \"form error\", \"shake on invalid\", \"hover lift\", \"avatar stack hover\", \"clear the search\", \"skeleton loader\", \"loading shimmer\", \"shimmer text\", \"sliding tabs\", \"segmented control\", \"tooltip\", \"reveal text\", \"tilt card\", \"3D hover tilt\", \"cursor glare\", \"plus to menu\", \"FAB morph\", \"accordion\", \"collapsible\", \"expand / collapse\", \"disclosure\", \"toast\", \"snackbar\", \"like button\", \"heart animation\", \"learn more arrow\", \"checkbox\", \"check animation\", \"spinning counter\", \"subtle number change\", \"live stat update\", \"odometer\", \"slot machine digits\", \"toggle\", \"switch\", \"thinking states\", \"AI status line\", \"agent reasoning\", \"reasoning stream\", \"streaming text\", \"stream words in\", \"matrix loader\", \"dot loader\", \"banner stack\", \"stacked toasts\", \"button press\", \"pressable\", \"loading button\", \"focus ring\", \"focus-visible\", \"floating label\", \"radio\", \"bottom sheet\", \"drawer\", \"drag to dismiss\", \"progress bar\", \"spinner\", \"chip\", \"tag input\", \"remove tag\", \"animated list\", \"row enter / exit\", \"carousel\", \"slider gallery\", \"pagination\", \"pager\", \"dropzone\", \"file upload\", \"star rating\", \"copy button\", \"copied tooltip\", \"sort table\", \"FLIP\". Also \"motion tokens\", \"scan for ad-hoc transitions\", \"replace hardcoded durations with motion tokens\", \"tokenize my animations\", and the commands transitions reveal, transitions review, transitions apply, transitions refine.",
+  "id": "Transisi CSS yang siap digunakan untuk aplikasi web. Gunakan saat mengimplementasikan lencana notifikasi, menu tarik-turun, modal, panel yang terbuka, transisi halaman, pengubahan ukuran kartu, pop-in angka, perubahan angka yang halus, pertukaran teks, pertukaran ikon, tanda centang keberhasilan, efek hover pada grup avatar, getaran saat status kesalahan, pembersihan pencarian/input, pemuat kerangka, teks berkilau, tab geser, tooltip, penampilan teks bertahap, kemiringan kartu saat hover, transformasi \"plus ke menu\", akordeon, toast, tombol suka, hover \"pelajari lebih lanjut\", centang kotak centang, penghitung berputar, tombol toggle, status pemikiran AI, alur penalaran, teks streaming, pemuat titik matriks, penumpukan banner, status penekanan tombol dan pemuatan, cincin fokus, label mengambang, radio button, laci dan lembar, bilah kemajuan, spinner, chip, masuk dan keluar baris daftar, carousel, paginasi, zona seret file, bintang penilaian, salin ke clipboard, atau pengurutan dan pengaturan ulang tabel. Pemicu pada \"tambahkan transisi\", \"animasikan menu tarik-turun\", \"buka modal dengan mulus\", \"tukar ikon\", \"geser halaman\", \"animasi bergantian\", \"transisi buka/tutup\", \"buat animasi\", \"fade antar\", \"animasi keberhasilan\", \"kesalahan formulir\", \"getar saat tidak valid\", \"angkat saat hover\", \"hover tumpukan avatar\", \"hapus pencarian\", \"skeleton loader\", \"efek berkilau saat memuat\", \"teks berkilau\", \"tab geser\", \"kontrol tersegmentasi\", \"tooltip\", \"tampilkan teks\", \"kartu miring\", \"hover miring 3D\", \"kilauan kursor\", \"tambah ke menu\", \"transformasi FAB\", \"akordeon\", \"dapat dilipat\", \"perluas / lipat\", \"pengungkapan\", \"toast\", \"snackbar\", \"tombol suka\", \"animasi hati\", \"panah pelajari lebih lanjut\", \"kotak centang\", \"animasi centang\", \"penghitung berputar\", \"perubahan angka halus\", \"pembaruan statistik langsung\", \"odometer\", \"angka mesin slot\", \"toggle\", \"sakelar\", \"status berpikir\", \"baris status AI\", \"penalaran agen\", \"aliran penalaran\", \"teks streaming\", \"aliran kata masuk\", \"pemuatan matriks\", \"pemuatan titik\", \"tumpukan spanduk\", \"toast bertumpuk\", \"penekanan tombol\", \"dapat ditekan\", \"tombol pemuatan\", \"cincin fokus\", \"fokus terlihat\", \"label mengambang\", \"radio\", \"lembar bawah\", \"laci\", \"seret untuk menutup\", \"bilah kemajuan\", \"spinner\", \"chip\", \"masukan tag\", \"hapus tag\", \"daftar animasi\", \"masuk/keluar baris\", \"karousel\", \"galeri slider\", \"paginasi\", \"pager\", \"dropzone\", \"unggah file\", \"peringkat bintang\", \"tombol salin\", \"tooltip disalin\", \"urutkan tabel\", \"FLIP\". Juga \"token gerakan\", \"pindai untuk transisi ad-hoc\", \"ganti durasi yang dikodekan secara permanen dengan token gerakan\", \"buat token animasi saya\", serta perintah \"tampilkan transisi\", \"tinjau transisi\", \"terapkan transisi\", dan \"sempurnakan transisi\"."
+ },
+ "transitions-polish": {
+  "source": "en",
+  "en": "Polish and refine existing motion against the transitions.dev motion-token scale — duration, distance, scale, blur, and easing — plus the rules for WHEN each token applies (open/close asymmetry, hover-in vs hover-out, stagger offsets, and intent delays). An add-on to the transitions-dev skill, focused on tuning what already animates rather than adding new transitions. Use when the user asks to \"polish my transitions\", \"refine the motion\", \"tune the timing / easing\", \"make the animation feel better / less janky\", \"tighten the durations\", \"fix the stagger\", \"align to the motion tokens\", \"audit the motion\", \"review my animations\", \"scan for ad-hoc transitions\", \"tokenize my animations\", or runs the commands transitions review or transitions polish. Also drives the Refine panel's Small refinement feature. Triggers on \"motion polish\", \"transition polish\", \"refine motion\", \"timing feels off\", \"too slow / too fast\", \"stagger\", \"delay\", \"open close timing\", \"hover in out\".",
+  "id": "Sempurnakan dan perhalus animasi yang sudah ada sesuai dengan skala token gerak transitions.dev — durasi, jarak, skala, blur, dan easing — serta aturan mengenai KAPAN setiap token diterapkan (asimetri buka/tutup, hover-in vs hover-out, offset stagger, dan penundaan intent). Sebuah ekstensi dari skill transitions-dev, yang berfokus pada penyempurnaan animasi yang sudah ada daripada menambahkan transisi baru. Gunakan saat pengguna meminta untuk \"memperhalus transisi saya\", \"menyempurnakan gerakan\", \"menyesuaikan waktu / easing\", \"membuat animasi terasa lebih baik / tidak tersendat-sendat\", \"memperketat durasi\", \"memperbaiki stagger\", \"menyelaraskan dengan token gerakan\", \"mengaudit gerakan\", \"meninjau animasi saya\", \"memindai transisi ad-hoc\", \"menokenisasi animasiku\", atau menjalankan perintah `transitions review` atau `transitions polish`. Juga menggerakkan fitur Penyempurnaan Kecil di panel Refine. Dipicu oleh \"penyempurnaan gerakan\", \"penyempurnaan transisi\", \"penyempurnaan gerakan\", \"waktu terasa tidak pas\", \"terlalu lambat / terlalu cepat\", \"ketidaksinkronan\", \"penundaan\", \"waktu buka-tutup\", \"hover masuk-keluar\"."
+ },
+ "transitions-ui-generation": {
+  "source": "en",
+  "en": "Make any UI, headline or image appear as if an AI agent is generating it, or show an agent working on UI already on screen. Variants: ui (a dotted wireframe drawn from the element's own structure, then the real UI behind a scan line), generation (the same in finer dots, the UI fading straight in), text (each glyph traced along its outline in flowing dots), small-text, image (sketch, halftone, colour dots, then the photo), auto, transform (an old UI morphing into a new one), scan (a band of dots sweeping over a UI on screen) and analyze (its parts tracked and labelled). Modes: skeleton, and skeleton + generation texts. Any framework. Use for a \"generation animation\", \"AI generating the UI\", \"agent building the component\", \"wireframe to UI reveal\", \"make it look generated\", \"headline generation\", \"image generation reveal\", \"morph old UI into new\", \"agent scanning the UI\", \"analyzing the screen\", or AI output being built. Commands: transitions generate, transitions generate texts, transitions generate preview.",
+  "id": "Buatlah antarmuka pengguna (UI), judul, atau gambar apa pun tampak seolah-olah dihasilkan oleh agen AI, atau tunjukkan agen yang sedang mengerjakan UI yang sudah ada di layar. Varian: ui (kerangka titik-titik yang digambar dari struktur elemen itu sendiri, kemudian UI asli di balik garis pemindaian), generation (hal yang sama dengan titik-titik yang lebih halus, UI muncul secara langsung), text (setiap glif ditelusuri sepanjang garis luarnya dengan titik-titik yang mengalir), small-text, image (sketsa, halftone, titik-titik warna, kemudian foto), auto, transform (UI lama berubah bentuk menjadi yang baru), scan (pita titik-titik yang menyapu UI di layar), dan analyze (bagian-bagiannya dilacak dan diberi label). Mode: skeleton, dan skeleton + teks generation. Kerangka kerja apa pun. Gunakan untuk \"animasi pembentukan\", \"AI yang menghasilkan antarmuka pengguna\", \"agen yang membangun komponen\", \"pengungkapan kerangka ke antarmuka pengguna\", \"membuatnya terlihat seperti dihasilkan\", \"pembentukan judul\", \"pengungkapan gambar yang dihasilkan\", \"transformasi antarmuka pengguna lama menjadi yang baru\", \"agen yang memindai antarmuka pengguna\", \"menganalisis layar\", atau output AI yang sedang dibangun. Perintah: transisi menghasilkan, transisi menghasilkan teks, transisi menghasilkan pratinjau."
+ },
+ "triage": {
+  "source": "en",
+  "en": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+  "id": "Proses masalah dan PR eksternal melalui mesin status yang terdiri dari peran-peran triase, kategorikan, verifikasi, lakukan pemeriksaan mendalam jika diperlukan, dan susun ringkasan yang siap disampaikan kepada agen."
+ },
+ "upskill": {
+  "source": "en",
+  "en": "Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved you the most time, then builds the ones you pick.",
+  "id": "Menganalisis sebuah proyek dan riwayat sesi agen Anda terkait proyek tersebut, mengusulkan skill, fitur unggulan, dan otomatisasi yang paling dapat menghemat waktu Anda, lalu mengembangkan fitur-fitur yang Anda pilih."
+ },
+ "variant": {
+  "source": "en",
+  "en": "Builds variants of a component for you to compare and refine. Once you choose one, it removes the picker and the other variants.",
+  "id": "Membuat beberapa varian dari suatu komponen agar Anda dapat membandingkan dan menyempurnakannya. Setelah Anda memilih salah satunya, pemilih (picker) dan varian lainnya akan dihapus."
+ },
+ "viewport-audit": {
+  "source": "en",
+  "en": "Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop.",
+  "id": "Memeriksa aplikasi Anda pada setiap lebar layar, mulai dari ponsel hingga desktop, memperbaiki hal-hal yang tidak berfungsi atau terlihat aneh, serta menyimpan tangkapan layar \"sebelum\" dan \"sesudah\" yang dilengkapi anotasi ke desktop Anda."
+ },
+ "wait-what": {
+  "source": "en",
+  "en": "Stop. That last message did not land: re-pitch it.",
+  "id": "Berhenti. Pesan terakhir itu tidak tersampaikan: sampaikan kembali dengan cara yang berbeda."
+ },
+ "wayfinder": {
+  "source": "en",
+  "en": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+  "id": "Rencanakan tugas yang sangat besar (melebihi kapasitas satu sesi agen) sebagai peta bersama yang berisi tiket keputusan di sistem pelacakan masalah Anda, lalu selesaikan satu per satu hingga jalur menuju tujuan menjadi jelas."
+ },
+ "web-artifacts-builder": {
+  "source": "en",
+  "en": "Suite of tools for creating elaborate, multi-component web artifacts in Muse using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex Muse Spaces, in-chat HTML widgets, or fullstack artifacts requiring state management, routing, or shadcn/ui components, not for simple single-file pages.",
+  "id": "Rangkaian alat untuk membuat artefak web yang rumit dan terdiri dari banyak komponen di Muse menggunakan teknologi front-end web modern (React, Tailwind CSS, shadcn/ui). Digunakan untuk Muse Spaces yang kompleks, widget HTML dalam obrolan, atau artefak full-stack yang memerlukan manajemen status, perutean, atau komponen shadcn/ui; tidak ditujukan untuk halaman sederhana yang hanya terdiri dari satu berkas."
+ },
+ "wizard": {
+  "source": "en",
+  "en": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
+  "id": "Buatlah panduan interaktif berbasis Bash yang memandu pengguna melalui langkah-langkah yang hanya dapat dilakukan oleh pengguna itu sendiri. Gunakan panduan ini saat menyiapkan infrastruktur, mengatur kredensial atau rahasia CI, menjelajahi dasbor pihak ketiga yang belum dikenal, atau menjalankan migrasi atau peralihan satu kali. Jangan gunakan panduan ini untuk langkah-langkah yang dapat dilakukan sendiri oleh agen."
+ },
+ "wondelai-clean-architecture": {
+  "source": "en",
+  "en": "Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions \"architecture layers\", \"dependency rule\", \"ports and adapters (hexagonal)\", \"onion architecture\", \"screaming architecture\", \"where should business logic go\", \"decouple from the database\", \"swap the framework without a rewrite\", or \"keep business rules independent\". Also trigger when deciding which layer code belongs in, isolating core logic from infrastructure, defining module boundaries, or debating whether the framework should call your code or the reverse. Covers component principles, boundaries, and SOLID. For code-level quality, see clean-code. For domain modeling, see domain-driven-design.",
+  "id": "Susunlah perangkat lunak berdasarkan Aturan Ketergantungan: ketergantungan kode sumber mengarah ke dalam, mulai dari kerangka kerja (frameworks) ke kasus penggunaan (use cases), hingga entitas. Gunakan saat pengguna menyebutkan \"lapisan arsitektur\", \"aturan ketergantungan\", \"port dan adaptor (heksagonal)\", \"arsitektur bawang\", \"arsitektur berteriak\", \"di mana logika bisnis harus ditempatkan\", \"memisahkan dari basis data\", \"mengganti kerangka kerja tanpa menulis ulang\", atau \"menjaga aturan bisnis tetap independen\". Juga berlaku saat memutuskan lapisan mana yang tepat untuk menempatkan kode, memisahkan logika inti dari infrastruktur, mendefinisikan batas-batas modul, atau mendiskusikan apakah kerangka kerja harus memanggil kode Anda atau sebaliknya. Mencakup prinsip-prinsip komponen, batas-batas, dan SOLID. Untuk kualitas tingkat kode, lihat clean-code. Untuk pemodelan domain, lihat domain-driven-design."
+ },
+ "wondelai-clean-code": {
+  "source": "en",
+  "en": "Write readable, maintainable code through disciplined naming, small functions, and clean error handling. Use when the user mentions \"clean up this code\", \"this function is too long\", \"code smells\", \"naming conventions\", \"boy scout rule\", \"single responsibility\", or \"unit test quality\". Also trigger when reviewing a pull request for readability, untangling a messy function, debating comment styles, or improving error-handling patterns. Covers SRP, comment discipline, formatting, and unit testing. For refactoring techniques, see refactoring-patterns. For architecture and dependency rules, see clean-architecture.",
+  "id": "Tulis kode yang mudah dibaca dan dirawat melalui penamaan yang terstruktur, fungsi-fungsi kecil, dan penanganan kesalahan yang rapi. Gunakan saat pengguna menyebutkan \"rapikan kode ini\", \"fungsi ini terlalu panjang\", \"code smells\", \"konvensi penamaan\", \"aturan pramuka\", \"tanggung jawab tunggal\", atau \"kualitas pengujian unit\". Juga gunakan saat meninjau pull request terkait keterbacaan, merapikan fungsi yang berantakan, mendiskusikan gaya penulisan komentar, atau meningkatkan pola penanganan kesalahan. Mencakup SRP, disiplin penulisan komentar, pemformatan, dan pengujian unit. Untuk teknik refactoring, lihat refactoring-patterns. Untuk aturan arsitektur dan ketergantungan, lihat clean-architecture."
+ },
+ "wondelai-cro-methodology": {
+  "source": "en",
+  "en": "Audit websites and landing pages for conversion issues and design evidence-based A/B tests. Use when the user mentions \"landing page isnt converting\", \"conversion rate\", \"A/B test\", \"why visitors leave\", \"objection handling\", \"bounce rate\", \"conversion funnel\", \"increase signups\", or \"people add to cart but dont buy\". Also trigger when diagnosing why signups are low, designing experiment hypotheses, or auditing checkout flows for friction points. Covers funnel mapping, persuasion assets, and objection/counter-objection frameworks. For overall marketing strategy, see one-page-marketing. For usability issues, see ux-heuristics.",
+  "id": "Lakukan audit terhadap situs web dan halaman arahan untuk mengidentifikasi masalah konversi serta merancang uji A/B berbasis bukti. Gunakan panduan ini ketika pengguna menyebutkan frasa seperti \"halaman arahan tidak menghasilkan konversi\", \"tingkat konversi\", \"uji A/B\", \"mengapa pengunjung pergi\", \"penanganan keberatan\", \"tingkat pantulan\", \"saluran konversi\", \"meningkatkan pendaftaran\", atau \"pengunjung menambahkan ke keranjang tetapi tidak membeli\". Juga aktifkan saat mendiagnosis penyebab rendahnya pendaftaran, merancang hipotesis eksperimen, atau mengaudit alur checkout untuk mengidentifikasi titik gesekan. Mencakup pemetaan saluran konversi, aset persuasi, dan kerangka kerja penolakan/tanggapan atas penolakan. Untuk strategi pemasaran secara keseluruhan, lihat one-page-marketing. Untuk masalah kegunaan, lihat ux-heuristics."
+ },
+ "wondelai-design-everyday-things": {
+  "source": "en",
+  "en": "Apply foundational design principles: affordances, signifiers, constraints, feedback, and conceptual models. Use when the user mentions \"why is this confusing\", \"affordance\", \"error prevention\", \"discoverability\", \"human-centered design\", \"mental model\", \"mapping\", \"seven stages of action\", \"users keep making mistakes\", \"this is unintuitive\", or \"people cant figure out how to use it\". Also trigger when reducing product complexity or feature creep. Covers the gulfs of execution and evaluation. For usability scoring, see ux-heuristics. For iOS-specific patterns, see ios-hig-design.",
+  "id": "Terapkan prinsip-prinsip dasar desain: affordance, penanda, batasan, umpan balik, dan model konseptual. Gunakan ketika pengguna menyebutkan \"mengapa ini membingungkan\", \"affordance\", \"pencegahan kesalahan\", \"kemudahan penemuan\", \"desain berpusat pada manusia\", \"model mental\", \"pemetaan\", \"tujuh tahap tindakan\", \"pengguna terus melakukan kesalahan\", \"ini tidak intuitif\", atau \"orang-orang tidak bisa memahami cara menggunakannya\". Juga diterapkan saat mengurangi kompleksitas produk atau penambahan fitur yang berlebihan. Mencakup kesenjangan antara pelaksanaan dan evaluasi. Untuk penilaian kegunaan, lihat ux-heuristics. Untuk pola khusus iOS, lihat ios-hig-design."
+ },
+ "wondelai-harness-audit": {
+  "source": "en",
+  "en": "Audit and harden a repository's AI coding agent harness across the 6 Software Factory Stations (Intent, Harness, Loop, Graph, Verification, Release) and place it on the Autonomy Ladder (Level 0–5). Use when you need to: (1) audit a repo's readiness for Claude Code, Codex, or Cursor using `@wondelai/harness-audit` or manual inspection, (2) diagnose why agents drift, loop, break tests, or stall in PR review, (3) fix duplicated AGENTS.md/CLAUDE.md, broken MCP configs, retired Codex settings, unguarded Stop hooks, or weak test oracles, (4) generate a verified remediation plan or scaffold starter harness files safely, or (5) climb from Level 2 paired prompting to Level 3–4 spec-driven verified loops.",
+  "id": "Lakukan audit dan perkuat sistem pengujian agen pemrograman AI pada repositori di seluruh 6 Stasiun Pabrik Perangkat Lunak (Intent, Harness, Loop, Graph, Verification, Release), lalu tempatkan hasilnya pada Skala Otonomi (Level 0–5). Gunakan saat Anda perlu: (1) mengaudit kesiapan repositori untuk Claude Code, Codex, atau Cursor menggunakan `@wondelai/harness-audit` atau pemeriksaan manual, (2) mendiagnosis mengapa agen menyimpang, terjebak dalam loop, gagal dalam pengujian, atau terhenti dalam tinjauan PR, (3) memperbaiki `AGENTS.md/CLAUDE.md` yang terduplikasi, konfigurasi MCP yang rusak, pengaturan Codex yang sudah tidak digunakan, `Stop hooks` yang tidak dilindungi, atau oracle pengujian yang lemah, (4) menghasilkan rencana perbaikan yang terverifikasi atau membuat kerangka file harness awal dengan aman, atau (5) naik dari Level 2 (paired prompting) ke Level 3–4 (loop terverifikasi yang didorong oleh spesifikasi)."
+ },
+ "wondelai-high-perf-browser": {
+  "source": "en",
+  "en": "Optimize web performance through network protocols, resource loading, and browser rendering internals. Use when the user mentions \"my site is slow\", \"Core Web Vitals\", \"HTTP/2 or HTTP/3\", \"resource hints\", \"network latency\", \"render blocking\", \"TCP/TLS optimization\", \"service worker\", \"Cache-Control or caching strategy\", or \"critical rendering path\". Also trigger when diagnosing slow page loads, optimizing time to first byte, choosing between WebSocket and SSE, or reducing bundle sizes. For UI visual performance, see refactoring-ui. For font loading, see web-typography.",
+  "id": "Optimalkan kinerja web melalui protokol jaringan, pemuatan sumber daya, dan mekanisme rendering internal browser. Gunakan saat pengguna menyebutkan \"situs saya lambat\", \"Core Web Vitals\", \"HTTP/2 atau HTTP/3\", \"petunjuk sumber daya\", \"latensi jaringan\", \"pemblokiran rendering\", \"optimasi TCP/TLS\", \"service worker\", \"Cache-Control atau strategi caching\", atau \"jalur rendering kritis\". Juga gunakan saat mendiagnosis pemuatan halaman yang lambat, mengoptimalkan waktu hingga byte pertama (time to first byte), memilih antara WebSocket dan SSE, atau mengurangi ukuran bundel. Untuk kinerja visual antarmuka pengguna (UI), lihat refactoring-ui. Untuk pemuatan font, lihat web-typography."
+ },
+ "wondelai-influence-psychology": {
+  "source": "en",
+  "en": "Apply the seven principles of ethical persuasion (reciprocity, commitment, social proof, authority, liking, scarcity, unity) to product design, copy, and sales. Use when the user mentions \"social proof\", \"persuasive copy\", \"why users dont convert\", \"ethical persuasion\", \"reciprocity\", \"scarcity tactics\", \"commitment and consistency\", \"shared identity\", \"in-group\", \"make my copy more persuasive\", \"increase trust\", or \"get more people to say yes\". Also trigger when designing testimonial sections, crafting urgency messaging, or improving trust signals on landing pages. Covers the principles, when each applies, and ethical limits. For deal negotiation tactics, see negotiation. For viral word-of-mouth, see contagious.",
+  "id": "Terapkan tujuh prinsip persuasi etis (timbal balik, komitmen, bukti sosial, otoritas, kesukaan, kelangkaan, kesatuan) dalam desain produk, teks pemasaran, dan penjualan. Gunakan saat pengguna menyebutkan \"bukti sosial\", \"tulisan persuasif\", \"mengapa pengguna tidak melakukan konversi\", \"persuasi etis\", \"timbal balik\", \"taktik kelangkaan\", \"komitmen dan konsistensi\", \"identitas bersama\", \"kelompok dalam\", \"buat tulisan saya lebih persuasif\", \"tingkatkan kepercayaan\", atau \"buat lebih banyak orang mengatakan ya\". Juga aktifkan saat merancang bagian testimonial, menyusun pesan urgensi, atau meningkatkan sinyal kepercayaan pada halaman arahan. Mencakup prinsip-prinsip, kapan masing-masing berlaku, dan batasan etis. Untuk taktik negosiasi kesepakatan, lihat negosiasi. Untuk promosi dari mulut ke mulut yang viral, lihat menular."
+ },
+ "wondelai-jobs-to-be-done": {
+  "source": "en",
+  "en": "Discover what customers truly need by analyzing the \"job\" they hire your product to do. Use when the user mentions \"customer discovery\", \"why customers churn\", \"what job does this solve\", \"competing against luck\", \"product-market fit\", \"switching behavior\", \"milkshake moment\", or \"functional vs emotional jobs\". Also trigger when investigating why users choose competitors, designing features around real customer needs, or reframing a value proposition. Covers JTBD interviews, competition analysis, and jobs-oriented roadmaps. For product positioning, see obviously-awesome. For rapid validation, see design-sprint. For non-leading interview technique, see mom-test.",
+  "id": "Temukan apa yang sebenarnya dibutuhkan pelanggan dengan menganalisis “tugas” yang ingin mereka selesaikan melalui produk Anda. Gunakan saat pengguna menyebut “penelusuran pelanggan”, “mengapa pelanggan berhenti berlangganan”, “tugas apa yang diselesaikan oleh produk ini”, “bersaing melawan keberuntungan”, “kesesuaian produk-pasar”, “perilaku berpindah”, “momen milkshake”, atau “tugas fungsional vs emosional”. Juga gunakan saat menyelidiki mengapa pengguna memilih pesaing, merancang fitur berdasarkan kebutuhan pelanggan yang sesungguhnya, atau merumuskan ulang proposisi nilai. Mencakup wawancara JTBD, analisis persaingan, dan peta jalan yang berorientasi pada tugas. Untuk penentuan posisi produk, lihat obviously-awesome. Untuk validasi cepat, lihat design-sprint. Untuk teknik wawancara non-mengarahkan, lihat mom-test."
+ },
+ "wondelai-lean-startup": {
+  "source": "en",
+  "en": "Design MVPs, validated learning experiments, and pivot-or-persevere decisions using Build-Measure-Learn. Use when the user mentions \"MVP scope\", \"validated learning\", \"pivot or persevere\", \"vanity metrics\", \"test assumptions\", \"innovation accounting\", \"build-measure-learn\", \"minimum viable experiment\", \"should we pivot\", \"test a business idea cheaply\", or \"build the smallest version first\". Also trigger when deciding what to include in a first version, measuring startup progress, or evaluating whether to change direction on a product bet. Covers innovation accounting and actionable metrics. For 5-day prototype testing, see design-sprint. For customer motivation analysis, see jobs-to-be-done.",
+  "id": "Rancang MVP, eksperimen pembelajaran yang tervalidasi, dan keputusan untuk mengubah arah atau tetap bertahan menggunakan pendekatan Build-Measure-Learn. Gunakan saat pengguna menyebutkan \"ruang lingkup MVP\", \"pembelajaran yang tervalidasi\", \"berubah arah atau terus maju\", \"metrik yang tidak relevan\", \"menguji asumsi\", \"akuntansi inovasi\", \"build-measure-learn\", \"eksperimen minimum yang layak\", \"haruskah kita berubah arah\", \"menguji ide bisnis dengan biaya rendah\", atau \"membangun versi terkecil terlebih dahulu\". Juga gunakan saat memutuskan apa yang akan dimasukkan ke dalam versi pertama, mengukur kemajuan startup, atau mengevaluasi apakah perlu mengubah arah pada taruhan produk. Mencakup akuntansi inovasi dan metrik yang dapat ditindaklanjuti. Untuk pengujian prototipe selama 5 hari, lihat design-sprint. Untuk analisis motivasi pelanggan, lihat jobs-to-be-done."
+ },
+ "wondelai-made-to-stick": {
+  "source": "en",
+  "en": "Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use when the user mentions \"make it memorable\", \"no one remembers our pitch\", \"tagline\", \"value proposition\", \"why the message isnt landing\", \"curse of knowledge\", or \"concrete language\". Also trigger when writing a pitch deck, simplifying a complex product explanation, or making a presentation more compelling. Covers the six SUCCESs traits and the curse of knowledge. For narrative brand frameworks, see storybrand-messaging. For viral sharing, see contagious.",
+  "id": "Buatlah pesan yang mudah dipahami, mudah diingat, dan mendorong tindakan dengan menggunakan daftar periksa SUCCESs (Sederhana, Tak Terduga, Konkret, Kredibel, Emosional, Cerita). Gunakan saat pengguna menyebutkan \"buatlah agar mudah diingat\", \"tak ada yang mengingat presentasi kami\", \"tagline\", \"nilai jual\", \"mengapa pesan tersebut tidak tersampaikan\", \"kutukan pengetahuan\", atau \"bahasa yang konkret\". Juga gunakan saat menyusun presentasi penjualan, menyederhanakan penjelasan produk yang rumit, atau membuat presentasi lebih menarik. Mencakup enam ciri SUCCESs dan kutukan pengetahuan. Untuk kerangka kerja merek naratif, lihat storybrand-messaging. Untuk penyebaran viral, lihat contagious."
+ },
+ "wondelai-negotiation": {
+  "source": "en",
+  "en": "Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. Use when the user mentions \"salary negotiation\", \"contract terms\", \"handling objections\", \"mirroring and labeling\", \"difficult conversation\", \"deal terms\", \"BATNA\", \"anchoring\", \"how do I ask for a raise\", \"get a better deal\", or \"they wont budge on price\". Also trigger when preparing for a vendor negotiation, resolving a pricing dispute, or navigating a high-stakes conversation where both sides need to feel heard. Covers accusation audits, Black Swan discovery, and the \"Thats Right\" technique. For persuasion in product and marketing, see influence-psychology.",
+  "id": "Persiapkan dan laksanakan negosiasi dengan menggunakan empati taktis, pertanyaan yang terukur, dan metode Ackerman. Gunakan saat pengguna menyebutkan \"negosiasi gaji\", \"ketentuan kontrak\", \"menangani keberatan\", \"mencerminkan dan memberi label\", \"percakapan sulit\", \"ketentuan kesepakatan\", \"BATNA\", \"anchoring\", \"bagaimana cara meminta kenaikan gaji\", \"mendapatkan kesepakatan yang lebih baik\", atau \"mereka tidak mau mengalah soal harga\". Juga gunakan saat mempersiapkan negosiasi dengan vendor, menyelesaikan sengketa harga, atau menghadapi percakapan berisiko tinggi di mana kedua belah pihak perlu merasa didengarkan. Mencakup audit tuduhan, penemuan Black Swan, dan teknik \"Thats Right\". Untuk persuasi dalam produk dan pemasaran, lihat psikologi pengaruh."
+ },
+ "wondelai-refactoring-patterns": {
+  "source": "en",
+  "en": "Apply named refactoring transformations to improve code structure without changing behavior. Use when the user mentions \"refactor this\", \"code smells\", \"extract method\", \"replace conditional\", \"technical debt\", \"move method\", \"inline variable\", \"decompose conditional\", or \"clean up this messy code\". Also trigger when cleaning up legacy code, preparing code for new features by restructuring, or identifying which transformation fits a specific code smell. Covers smell-driven refactoring, safe transformation sequences, and testing guards. For code-quality foundations, see clean-code. For managing complexity, see software-design-philosophy.",
+  "id": "Terapkan transformasi refactoring yang telah diberi nama untuk memperbaiki struktur kode tanpa mengubah perilakunya. Gunakan saat pengguna menyebutkan \"refactor ini\", \"code smells\", \"ekstrak metode\", \"ganti kondisional\", \"utang teknis\", \"pindahkan metode\", \"inline variabel\", \"uraikan kondisional\", atau \"bersihkan kode yang berantakan ini\". Juga aktifkan saat membersihkan kode warisan, mempersiapkan kode untuk fitur baru melalui restrukturisasi, atau mengidentifikasi transformasi mana yang sesuai dengan \"code smell\" tertentu. Mencakup refaktoring berbasis \"code smell\", urutan transformasi yang aman, dan pengujian penjaga. Untuk dasar-dasar kualitas kode, lihat clean-code. Untuk mengelola kompleksitas, lihat software-design-philosophy."
+ },
+ "wondelai-release-it": {
+  "source": "en",
+  "en": "Build production-ready systems with stability patterns: circuit breakers, bulkheads, timeouts, and retry logic. Use when the user mentions \"production outage\", \"circuit breaker\", \"deployment pipeline\", \"chaos engineering\", \"retry storm\", \"health checks\", \"my service keeps crashing\", \"prevent cascading failures\", or \"make it resilient\". Also trigger when designing resilient microservices, planning zero-downtime deployments, or capacity-planning for peak load. Covers stability patterns, capacity planning, deploy/release decoupling, and observability. For data systems, see ddia-systems. For system architecture, see system-design.",
+  "id": "Bangun sistem yang siap produksi dengan pola stabilitas: circuit breaker, bulkhead, timeout, dan logika percobaan ulang. Gunakan saat pengguna menyebutkan \"gangguan produksi\", \"circuit breaker\", \"pipeline deployment\", \"chaos engineering\", \"retry storm\", \"pemeriksaan kesehatan\", \"layanan saya terus crash\", \"mencegah kegagalan berantai\", atau \"jadikan sistem ini tangguh\". Juga gunakan saat merancang mikroservis yang tangguh, merencanakan deployment tanpa downtime, atau perencanaan kapasitas untuk beban puncak. Mencakup pola stabilitas, perencanaan kapasitas, pemisahan proses deploy dan rilis, serta observabilitas. Untuk sistem data, lihat ddia-systems. Untuk arsitektur sistem, lihat system-design."
+ },
+ "wondelai-system-design": {
+  "source": "en",
+  "en": "Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions \"system design\", \"scale this\", \"high availability\", \"rate limiter\", \"design a URL shortener\", \"design Twitter\", \"design Uber\", \"design a news feed\", \"system design interview\", \"capacity planning\", or \"distributed architecture\". Also trigger when estimating infrastructure requirements, choosing between microservices and monoliths, or designing for millions of concurrent users. Covers common system designs (TinyURL, feeds, chat) and back-of-the-envelope estimation. For data fundamentals, see ddia-systems. For resilience, see release-it.",
+  "id": "Rancang sistem terdistribusi yang dapat diskalakan dengan menggunakan pendekatan terstruktur untuk penyeimbangan beban, caching, penskalaan basis data, dan antrian pesan. Gunakan saat pengguna menyebutkan \"desain sistem\", \"skalakan ini\", \"ketersediaan tinggi\", \"pembatas laju\", \"desain pemendek URL\", \"desain Twitter\", \"desain Uber\", \"desain umpan berita\", \"wawancara desain sistem\", \"perencanaan kapasitas\", atau \"arsitektur terdistribusi\". Juga aktifkan saat memperkirakan persyaratan infrastruktur, memilih antara layanan mikro dan monolitik, atau merancang untuk jutaan pengguna secara bersamaan. Mencakup desain sistem umum (TinyURL, umpan berita, obrolan) dan perkiraan kasar. Untuk dasar-dasar data, lihat ddia-systems. Untuk ketahanan, lihat release-it."
+ },
+ "wondelai-ux-heuristics": {
+  "source": "en",
+  "en": "Evaluate and improve interface usability using heuristic analysis. Use when the user mentions \"usability audit\", \"users are confused\", \"form usability\", \"navigation problems\", \"Nielsen heuristics\", \"cognitive walkthrough\", or \"is this easy to use\". Also trigger when reviewing a design for usability issues, improving form-completion rates, or evaluating information architecture and navigation. Covers Krug's laws, Nielsen's 10 heuristics, severity ratings, dark-pattern recognition, and accessibility. For visual design fixes, see refactoring-ui. For conversion-focused audits, see cro-methodology.",
+  "id": "Evaluasi dan tingkatkan kegunaan antarmuka menggunakan analisis heuristik. Gunakan analisis ini ketika pengguna menyebutkan \"audit kegunaan\", \"pengguna bingung\", \"kegunaan formulir\", \"masalah navigasi\", \"heuristik Nielsen\", \"cognitive walkthrough\", atau \"apakah ini mudah digunakan\". Juga gunakan saat meninjau desain untuk masalah kegunaan, meningkatkan tingkat penyelesaian formulir, atau mengevaluasi arsitektur informasi dan navigasi. Mencakup hukum-hukum Krug, 10 heuristik Nielsen, penilaian tingkat keparahan, pengenalan pola gelap, dan aksesibilitas. Untuk perbaikan desain visual, lihat refactoring-ui. Untuk audit yang berfokus pada konversi, lihat cro-methodology."
+ },
+ "wondelai-working-with-legacy-code": {
+  "source": "en",
+  "en": "Safely change and test untested codebases using Feathers' \"Working Effectively with Legacy Code\". Use when the user mentions \"legacy code\", \"no tests\", \"untested codebase\", \"how do I test this\", \"seams\", \"characterization tests\", \"golden master\", \"sprout method\", \"afraid to change this code\", \"monster method\", \"dependency breaking\", or \"inherited a messy codebase\". Also trigger when changing code without tests safely, getting a class under test when constructors, statics, or singletons block it, adding features to tangled modules, or planning incremental test coverage for an old codebase. Covers the legacy-code change algorithm, seams, characterization tests, sprout/wrap, and dependency-breaking techniques. For refactoring code that already has tests, see refactoring-patterns. For day-to-day code quality, see clean-code.",
+  "id": "Ubah dan uji basis kode yang belum diuji dengan aman menggunakan panduan Feathers berjudul \"Bekerja Secara Efektif dengan Kode Warisan\". Gunakan saat pengguna menyebutkan \"kode warisan\", \"tanpa pengujian\", \"basis kode yang belum diuji\", \"bagaimana cara menguji ini\", \"seams\", \"pengujian karakterisasi\", \"golden master\", \"metode sprout\", \"takut mengubah kode ini\", \"metode monster\", \"pemutusan ketergantungan\", atau \"mewarisi basis kode yang berantakan\". Juga gunakan saat mengubah kode tanpa pengujian dengan aman, memastikan kelas dapat diuji meskipun konstruktor, variabel statis, atau singleton menghalanginya, menambahkan fitur ke modul yang rumit, atau merencanakan cakupan pengujian bertahap untuk basis kode lama. Mencakup algoritma perubahan kode warisan, seams, pengujian karakterisasi, sprout/wrap, dan teknik pemutusan ketergantungan. Untuk refaktoring kode yang sudah memiliki pengujian, lihat refactoring-patterns. Untuk kualitas kode sehari-hari, lihat clean-code."
+ },
+ "writing-beats": {
+  "source": "en",
+  "en": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+  "id": "Menulis, mengeksplorasi; menyusun bahan mentah menjadi sebuah perjalanan irama, memperkuat setiap unsur sebelum irama bertumpu padanya."
+ },
+ "writing-for-agents": {
+  "source": "en",
+  "en": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+  "id": "Menyusun dokumen untuk agen. Gunakan saat membuat atau mengedit skill, atau mengubah berkas AGENTS.md atau CLAUDE.md."
+ },
+ "writing-fragments": {
+  "source": "en",
+  "en": "Writing, explore: mine raw fragments, no structure yet.",
+  "id": "Menulis, mengeksplorasi: menggali fragmen-fragmen mentah, belum ada strukturnya."
+ },
+ "writing-shape": {
+  "source": "en",
+  "en": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
+  "id": "Menulis, memanfaatkan: mengubah bahan mentah menjadi sebuah artikel, paragraf demi paragraf."
+ },
+ "youtube-short-subtitle": {
+  "source": "id",
+  "en": "Create a 9:16 vertical short video (TikTok/Shorts/Reels) from a YouTube video clip with clean, re-edited subtitles, a hook at the top, a blurred background, and three versions of the caption. Mimic the style of Hermes, whose work was praised by users on Dec. 11–12, 2026 (Ustaz Felix’s short video about aliens, with spot-on subtitles). Use this when users request short clips from YouTube or longer videos.",
+  "id": "Buat video short vertikal 9:16 (TikTok/Shorts/Reels) dari potongan video YouTube dengan subtitle bersih hasil susunan ulang, hook di atas, latar blur, dan caption tiga versi. Meniru alur Hermes yang hasilnya dipuji pengguna 11-12 Des 2026 (short Ustaz Felix soal alien, subtitle pas). Pakai saat pengguna minta short/clip dari YouTube atau video panjang."
+ }
+}

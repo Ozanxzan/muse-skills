@@ -5,6 +5,8 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
+import json
+DESCRIPTIONS = json.loads((ROOT / "data" / "descriptions.json").read_text()) if (ROOT / "data" / "descriptions.json").exists() else {}
 
 def clean(s):
     return re.sub(r"\s+", " ", str(s or "")).strip()
@@ -51,6 +53,7 @@ out = []
 out.append("# Muse Skills\n")
 out.append("![Maskot Muse yang lucu dengan kotak skill](assets/muse-mascot.webp)\n")
 out.append(f"Kumpulan **{len(rows)} skill custom untuk Muse**, masing-masing dengan `SKILL.md` dan file pendampingnya.\n")
+out.append(f"A collection of **{len(rows)} custom skills for Muse**, each with its own `SKILL.md` and supporting files. Skill descriptions are available in English and Indonesian in [DAFTAR-SKILL.md](DAFTAR-SKILL.md).\n")
 out.append("## Download\n")
 out.append(f"**[Download muse-skills.zip](https://github.com/Ozanxzan/muse-skills/releases/latest/download/muse-skills.zip)** — semua {len(rows)} skill dalam satu file ZIP.\n")
 out.append("Atau clone repo ini:\n")
@@ -74,14 +77,19 @@ out.append("- README dan daftar skill dibuat otomatis oleh [`scripts/generate-re
 # DAFTAR-SKILL.md: penjelasan detail setiap skill
 out = []
 out.append("# Daftar Skill\n")
-out.append(f"Penjelasan detail {len(rows)} skill. Kembali ke [README](README.md) untuk download.\n")
+out.append(f"Penjelasan detail {len(rows)} skill dalam bahasa Inggris dan Indonesia. Detailed descriptions of {len(rows)} skills in English and Indonesian. Kembali ke [README](README.md) untuk download.\n")
 out.append("## Daftar isi\n")
 for i, (folder, name, desc, *_rest) in enumerate(rows, 1):
     out.append(f"{i}. [{name}](#{anchor(i, name, folder)}) (`{folder}`)")
 out.append("\n## Penjelasan detail setiap skill\n")
 for i, (folder, name, desc, headings, nfiles, subdirs) in enumerate(rows, 1):
     out.append(f"### {i}. {name} (`{folder}`)\n")
-    out.append(f"**Fungsi:** {desc}\n" if desc else "**Fungsi:** Lihat `SKILL.md` di folder skill ini.\n")
+    bilingual = DESCRIPTIONS.get(folder, {})
+    if bilingual.get("en") and bilingual.get("id"):
+        out.append(f"**English:** {bilingual['en']}\n")
+        out.append(f"**Bahasa Indonesia:** {bilingual['id']}\n")
+    else:
+        out.append(f"**Fungsi:** {desc}\n" if desc else "**Fungsi:** Lihat `SKILL.md` di folder skill ini.\n")
     if headings:
         out.append("**Isi utama `SKILL.md`:** " + "; ".join(headings[:10]) + ("." if len(headings) <= 10 else f"; dan {len(headings)-10} bagian lain."))
     extra = f" Folder pendamping: {', '.join('`'+s+'/`' for s in subdirs)}." if subdirs else " Tanpa folder pendamping."
