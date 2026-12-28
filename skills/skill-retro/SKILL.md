@@ -1,6 +1,6 @@
 ---
 name: skill-retro
-description: Gunakan saat Zan meminta retro, retrospeksi, peninjauan berkala, atau audit pola kerja Muse; saat koreksi yang sama muncul tiga kali; saat koleksi skill terasa tumpang tindih atau membengkak; dan sesudah proyek besar selesai dan perlu dilihat pola kegagalan, biaya, dan pelajaran yang berulang.
+description: Gunakan saat pengguna meminta retro, retrospeksi, peninjauan berkala, atau audit pola kerja Muse; saat koreksi yang sama muncul tiga kali; saat koleksi skill terasa tumpang tindih atau membengkak; dan sesudah proyek besar selesai dan perlu dilihat pola kegagalan, biaya, dan pelajaran yang berulang.
 ---
 
 # Skill Retro versi Muse
@@ -10,7 +10,7 @@ pelajaran per kejadian. Retro melihat ke belakang dalam satu periode dan
 bertanya: apa yang berulang, apa yang membakar biaya, apa yang sudah tidak
 benar lagi, dan apa satu perubahan yang paling mengurangi pengulangan itu.
 
-Dibuat 15 Des 2026 atas pilihan Zan. Skill-retro dari paket koleksi sengaja
+Dibuat 15 Des 2026 atas pilihan pengguna. Skill-retro dari paket koleksi sengaja
 dilewati 8 Des 2026 karena alur lima langkahnya bergantung pada skrip untuk
 sesi Claude Code dan Codex, bukan Muse. Versi ini ditulis ulang untuk Muse:
 manual saat diminta, tanpa skrip wajib, tanpa cron baru.
@@ -19,12 +19,12 @@ manual saat diminta, tanpa skrip wajib, tanpa cron baru.
 
 Retro bila salah satu ini terjadi:
 
-- Zan meminta retro, retrospeksi, peninjauan, atau audit pola kerja.
+- Pengguna meminta retro, retrospeksi, peninjauan, atau audit pola kerja.
 - Koreksi yang sama, atau kegagalan dengan bentuk yang sama, muncul tiga
   kali dalam periode yang ditinjau.
-- Koleksi skill membengkak atau terasa tumpang tindih, dan Zan bertanya apa
+- Koleksi skill membengkak atau terasa tumpang tindih, dan pengguna bertanya apa
   yang kurang, duplikat, atau tidak terpakai.
-- Proyek besar selesai, dihentikan Zan, atau menghabiskan biaya yang terasa
+- Proyek besar selesai, dihentikan pengguna, atau menghabiskan biaya yang terasa
   tidak sebanding dengan hasilnya.
 
 Tidak usah retro bila:
@@ -36,13 +36,13 @@ Tidak usah retro bila:
   tujuh hari terakhir atau satu proyek bernama, sebelum membaca apa pun.
 
 Retro tidak berjalan terjadwal atas inisiatif Muse. Cron, hook, atau
-pemantauan baru hanya bila Zan menyetujuinya sesudah tahu biaya tokennya.
+pemantauan baru hanya bila pengguna menyetujuinya sesudah tahu biaya tokennya.
 Sistem latar Muse sudah merapikan memori dan skill tiap hari; retro tidak
 menduplikasi kerja itu, retro menilai polanya.
 
 ## Biaya dulu, baru membaca
 
-Sebelum mulai, sebutkan ke Zan perkiraan biayanya dalam kata sederhana:
+Sebelum mulai, sebutkan ke pengguna perkiraan biayanya dalam kata sederhana:
 periode yang ditinjau, sumber yang akan dibaca, dan batasnya. Aturan hematnya:
 
 - Mulai dari hitungan murah: jumlah skill, jumlah catatan, tanggal, dan
@@ -51,11 +51,11 @@ periode yang ditinjau, sumber yang akan dibaca, dan batasnya. Aturan hematnya:
   skill (57 bawaan + 175 custom); membaca semuanya adalah pembakaran token,
   bukan ketelitian. Sampel dan pencarian yang terarah mengalahkan bacaan
   menyeluruh.
-- Jangan membaca seluruh riwayat chat utama. Aturan Zan tetap berlaku: di
-  chat utama hanya 10 pesan terakhir, kecuali Zan meminta lain. Pakai
+- Jangan membaca seluruh riwayat chat utama. Aturan pengguna tetap berlaku: di
+  chat utama hanya 10 pesan terakhir, kecuali pengguna meminta lain. Pakai
   pencarian memori dan file harian dalam periode retro.
 - Berhenti membaca bila pola sudah terbukti. Retro selesai saat usulannya
-  bisa diputuskan Zan, bukan saat semua file habis dibaca.
+  bisa diputuskan pengguna, bukan saat semua file habis dibaca.
 
 ## Sumber bukti
 
@@ -66,7 +66,7 @@ Pakai yang relevan dengan pertanyaan retro, bukan semuanya:
 - File memori harian dalam periode retro, dicari dengan kata kunci koreksi,
   gagal, macet, stop, dan nama proyeknya.
 - `~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md`: gesekan yang masih
-  terbuka dan perbaikan yang belum dianggap selesai oleh Zan.
+  terbuka dan perbaikan yang belum dianggap selesai oleh pengguna.
 - Katalog skill: hitungan folder di `~/workspace/custom-skills/` dan
   `/opt/muse/skills/`, lalu `muse.skill_search` untuk menguji apakah skill
   yang dicurigai tumpang tindih benar-benar berebut pemicu yang sama.
@@ -86,12 +86,12 @@ pencarian, bukan dengan keberadaan file pendamping.
    misalnya "koreksi apa yang berulang minggu ini" atau "skill mana yang
    tumpang tindih". Pertanyaan kedua menunggu retro berikutnya.
 2. **Kumpulkan kejadian, bukan kesan.** Tiap temuan menunjuk kejadian
-   bertanggal: koreksi Zan, kegagalan, biaya, atau keputusan. Temuan tanpa
+   bertanggal: koreksi pengguna, kegagalan, biaya, atau keputusan. Temuan tanpa
    kejadian adalah dugaan, beri label dugaan.
 3. **Pola butuh pengulangan atau harga.** Disebut pola bila muncul dua kali
    atau lebih, atau sekali tetapi mahal, misalnya pekerjaan latar yang
    membakar token berhari-hari atau subagen macet yang baru ketahuan karena
-   Zan bertanya. Sekali dan murah adalah kejadian, serahkan ke self-learning.
+   Pengguna bertanya. Sekali dan murah adalah kejadian, serahkan ke self-learning.
 4. **Bedakan sebab dari gejala.** "Lambat" bukan sebab. Sebabnya bisa model,
    router, gateway, batas platform, brief yang longgar, atau tidak ada yang
    mengecek. Usulan perbaikan harus menyentuh sebabnya.
@@ -101,48 +101,48 @@ pencarian, bukan dengan keberadaan file pendamping.
    per pekerja tidak terlihat, katakan tidak terlihat, jangan dikejar lewat
    catatan yang lebih mahal dari jawabannya.
 6. **Nilai koleksi skill dari pemicunya.** Dua skill tumpang tindih bila
-   kata pemicu Zan yang sama menemukan keduanya dan isinya memerintahkan hal
+   kata pemicu pengguna yang sama menemukan keduanya dan isinya memerintahkan hal
    yang sama atau bertabrakan. Judul mirip saja belum tumpang tindih. Skill
    yang jarang terpicu belum tentu tidak berguna; skill untuk kejadian
    langka yang mahal memang jarang dipakai.
 7. **Urutkan usulan dari dampak per biaya.** Usulan teratas adalah perubahan
    terkecil yang mencegah pengulangan termahal. Usulan yang butuh keputusan
-   Zan dipisah dari yang boleh langsung dikerjakan.
+   Pengguna dipisah dari yang boleh langsung dikerjakan.
 
 ## Batas persetujuan
 
 - Retro menghasilkan usulan, bukan perubahan diam-diam. Menghapus, menggabung,
-  atau menonaktifkan skill butuh persetujuan Zan, sesudah ditunjukkan bukti
+  atau menonaktifkan skill butuh persetujuan pengguna, sesudah ditunjukkan bukti
   tumpang tindih atau tidak terpakainya.
 - Mengubah situs, jadwal, cron, hook, atau publikasi atas nama retro butuh
-  persetujuan Zan, sama seperti aturan self-learning.
+  persetujuan pengguna, sama seperti aturan self-learning.
 - Belajar internal dari hasil retro mengikuti skill `self-learning`: simpan
   ke rumah yang tepat, satu pelajaran satu rumah, laporkan singkat.
 - Aturan lama yang ternyata kedaluwarsa tidak dihapus diam-diam dari memori
   atau AGENTS.md. Tunjukkan aturan itu, bukti kedaluwarsanya, dan penggantinya,
-  lalu minta keputusan Zan bila aturan itu berasal dari perintahnya.
+  lalu minta keputusan pengguna bila aturan itu berasal dari perintahnya.
 
-## Bentuk laporan ke Zan
+## Bentuk laporan ke pengguna
 
 Laporan retro pendek dan bisa diputuskan. Urutannya:
 
 1. Periode dan pertanyaan yang ditinjau, satu kalimat.
 2. Pola yang terbukti, paling banyak tiga, masing-masing dengan kejadian
    bertanggal dan biayanya bila ada angka.
-3. Yang sehat dan tidak perlu diubah, satu atau dua baris, supaya Zan tahu
+3. Yang sehat dan tidak perlu diubah, satu atau dua baris, supaya pengguna tahu
    apa yang sengaja dibiarkan.
 4. Usulan urut dampak per biaya, ditandai mana yang boleh langsung
-   kukerjakan dan mana yang butuh keputusan Zan.
+   kukerjakan dan mana yang butuh keputusan pengguna.
 5. Satu rekomendasi utama dengan alasannya. Bila tidak ada pola yang terbukti,
    katakan itu apa adanya dan berhenti; retro tanpa temuan bukan kegagalan.
 
 Jangan kirim laporan retro berkali-kali untuk periode yang sama. Satu
-laporan, lalu tunggu keputusan Zan.
+laporan, lalu tunggu keputusan pengguna.
 
 ## Contoh nyata
 
 - Retro biaya Desember 2026 akan menemukan pola yang sama di dua kejadian
-  berbeda: perburuan Wells Fargo yang dihentikan Zan 13 Des karena laporan
+  berbeda: perburuan Wells Fargo yang dihentikan pengguna 13 Des karena laporan
   dan run pemantau membakar token berkali-kali, dan subagen audit Drive yang
   macet 22 menit pada 15 Des tanpa ada yang mengecek. Gejalanya beda,
   sebabnya sama: pekerjaan latar tanpa penanggung jawab yang mengecek pada
@@ -159,13 +159,13 @@ laporan, lalu tunggu keputusan Zan.
 
 - Retro yang membaca semuanya lalu melaporkan semuanya. Itu pembakaran
   token dengan nama peninjauan.
-- Mengusulkan cron retro berkala sebelum Zan tahu dan menyetujui biayanya.
+- Mengusulkan cron retro berkala sebelum pengguna tahu dan menyetujui biayanya.
 - Menghapus atau menggabung skill karena judulnya mirip, tanpa uji pemicu.
 - Menyebut skill tidak terpakai hanya karena tidak muncul di daftar prompt.
   Sebagian besar skill memang hanya muncul saat dicari.
 - Mengubah dugaan menjadi temuan, atau satu kejadian murah menjadi pola.
-- Mengulang usulan yang sudah ditolak atau disuruh Zan biarkan. Keputusan
-  "biarkan saja" menutup usulan itu sampai Zan membukanya lagi.
+- Mengulang usulan yang sudah ditolak atau disuruh pengguna biarkan. Keputusan
+  "biarkan saja" menutup usulan itu sampai pengguna membukanya lagi.
 
 ## Daftar cek sebelum selesai
 
@@ -174,7 +174,7 @@ laporan, lalu tunggu keputusan Zan.
       terbukti.
 - [ ] Tiap pola punya kejadian bertanggal; dugaan berlabel dugaan.
 - [ ] Biaya dibedakan antara CPU, waktu menunggu, dan token.
-- [ ] Usulan terurut dampak per biaya, dan yang butuh keputusan Zan terpisah.
-- [ ] Tidak ada skill dihapus, jadwal diubah, atau aturan perintah Zan
+- [ ] Usulan terurut dampak per biaya, dan yang butuh keputusan pengguna terpisah.
+- [ ] Tidak ada skill dihapus, jadwal diubah, atau aturan perintah pengguna
       dicabut tanpa persetujuannya.
 - [ ] Laporan satu kali, pendek, dengan satu rekomendasi utama.

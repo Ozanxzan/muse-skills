@@ -50,9 +50,9 @@ Rollback bukan soal punya cadangan. Di staging, benar-benar lakukan: pasang kead
 
 ### 6. Keputusan, observasi, catatan
 
-- Laporkan ke Zan: hasil tiga lapis uji, angka perbandingan, hasil latihan rollback, dan rekomendasi simpan atau rollback. Keputusan simpan adalah milik Zan.
-- Sesudah simpan, versi lama tetap disimpan sampai masa observasi preregistrasi selesai tanpa regresi. Penghapusan versi lama butuh persetujuan Zan lagi.
-- Selama observasi, metrik yang gagal mencapai batas preregistrasi berarti usulkan rollback ke Zan dengan buktinya. **Tidak ada rollback otomatis**; yang otomatis hanya pemantauan dan laporan.
+- Laporkan ke pengguna: hasil tiga lapis uji, angka perbandingan, hasil latihan rollback, dan rekomendasi simpan atau rollback. Keputusan simpan adalah milik pengguna.
+- Sesudah simpan, versi lama tetap disimpan sampai masa observasi preregistrasi selesai tanpa regresi. Penghapusan versi lama butuh persetujuan pengguna lagi.
+- Selama observasi, metrik yang gagal mencapai batas preregistrasi berarti usulkan rollback ke pengguna dengan buktinya. **Tidak ada rollback otomatis**; yang otomatis hanya pemantauan dan laporan.
 - Catat di memori atau laporan: versi lama dan baru, commit atau versi kandidat, hasil uji, lokasi cadangan, dan tanggal akhir observasi. Rollback yang terjadi dicatat alasannya; rollback adalah hasil normal, menyembunyikannya yang dilarang.
 
 ## Definisi "terbukti lebih baik"
@@ -71,7 +71,7 @@ Lima-limanya harus terpenuhi:
 |---|---|
 | "README-nya bilang jauh lebih bagus" | Itu klaim, bukan bukti. Uji berpasangan yang menentukan. |
 | "Pengguna buru-buru, langsung ganti saja" | Buru-buru adalah alasan staging dan cadangan, bukan alasan melewatkannya. |
-| "Hapus yang lama biar bersih" | Versi lama adalah jalur rollback. Hapus hanya sesudah observasi dan persetujuan Zan. |
+| "Hapus yang lama biar bersih" | Versi lama adalah jalur rollback. Hapus hanya sesudah observasi dan persetujuan pengguna. |
 | "Sudah dites, aman" | Tunjukkan perintah dan outputnya, atau anggap belum dites. |
 | "Seri saja, simpan yang baru" | Seri berarti rollback, kecuali tambahan murni berlabel jelas. |
 | "Nanti kalau regresi tinggal install ulang" | Itu rollback yang belum dilatih. Latih dulu di langkah 5. |
@@ -83,5 +83,5 @@ Lima-limanya harus terpenuhi:
 - Menghapus versi lama sebelum masa observasi berakhir.
 - Vonis "lebih baik" dari kurang dari 8 pasangan, dari satu juri tak terkalibrasi, atau dari tes flaky.
 - Menjalankan kode kandidat tak tepercaya dengan alasan "sudah di subprocess".
-- Rollback otomatis tanpa keputusan Zan.
+- Rollback otomatis tanpa keputusan pengguna.
 - Upgrade tanpa celah nyata yang tertulis.

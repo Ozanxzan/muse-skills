@@ -117,7 +117,7 @@ Bersihkan struktur bahasa Inggris yang dialihbahasakan secara harfiah:
 
 ## 4. Rute Sub-Kaidah (Deep-Dive On-Demand)
 
-Kaidah editorial lanjutan terbagi ke **delapan berkas sub-skill** (**empat strata kebahasaan** + **empat domain spesifik**; enam domain lain dihapus atas keputusan Zan 27 Des 2026). Muat HANYA rute yang relevan dengan naskah agar hemat konteks. Aturan integritas ilmiah pada dokumen ini tetap mengikat penuh dan TIDAK terduplikasi di sub-skill. Satu naskah boleh menyentuh beberapa strata dan satu domain sekaligus - muat semua berkas yang relevan.
+Kaidah editorial lanjutan terbagi ke **delapan berkas sub-skill** (**empat strata kebahasaan** + **empat domain spesifik**; enam domain lain dihapus atas keputusan pengguna 27 Des 2026). Muat HANYA rute yang relevan dengan naskah agar hemat konteks. Aturan integritas ilmiah pada dokumen ini tetap mengikat penuh dan TIDAK terduplikasi di sub-skill. Satu naskah boleh menyentuh beberapa strata dan satu domain sekaligus - muat semua berkas yang relevan.
 
 ### Rute Strata Kebahasaan
 

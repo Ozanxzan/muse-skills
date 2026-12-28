@@ -5,7 +5,7 @@ description: Debug and automate web pages with Chrome DevTools MCP in Muse — n
 
 # Chrome DevTools in Muse
 
-Use this when Zan asks to debug, inspect, screenshot, or automate a web
+Use this when pengguna asks to debug, inspect, screenshot, or automate a web
 page with Chrome DevTools, or to check a page's console, network,
 performance, or Lighthouse result.
 

@@ -1,5 +1,5 @@
 name: "cowork"
 title: "Cowork untuk Muse"
-description: "Gunakan saat Zan berkata cowork atau cowworking, meminta Muse mengerjakan sesuatu sampai jadi, membuat laporan, dokumen, spreadsheet, presentasi, atau Space dari file dan data yang tersebar, merapikan workspace, menjalankan tugas multi-langkah atau kerja latar, atau menjadwalkan tugas berulang."
+description: "Gunakan saat pengguna berkata cowork atau cowworking, meminta Muse mengerjakan sesuatu sampai jadi, membuat laporan, dokumen, spreadsheet, presentasi, atau Space dari file dan data yang tersebar, merapikan workspace, menjalankan tugas multi-langkah atau kerja latar, atau menjadwalkan tugas berulang."
 category: "Work and knowledge"
 include_in_prompt: true

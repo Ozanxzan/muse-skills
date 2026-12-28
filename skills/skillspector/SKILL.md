@@ -1,6 +1,6 @@
 # SkillSpector — Pemindai Keamanan Skill (NVIDIA)
 
-Gunakan saat memeriksa skill AI (folder berisi `SKILL.md` + skrip) sebelum dipasang, terutama skill dari repo GitHub orang lain. Juga saat Zan bertanya apakah sebuah skill aman dipasang.
+Gunakan saat memeriksa skill AI (folder berisi `SKILL.md` + skrip) sebelum dipasang, terutama skill dari repo GitHub orang lain. Juga saat pengguna bertanya apakah sebuah skill aman dipasang.
 
 SkillSpector adalah scanner open-source Apache-2.0 dari NVIDIA. Ia memberi skor risiko 0-100 dan rekomendasi SAFE, CAUTION, atau DO NOT INSTALL. Terpasang 25 Nov 2026 (v2.13.7) setelah repo-nya di-scan bersih pakai `repo-malware-scan` — laporan: `~/workspace/repo-scans/skillspector-2026-11-25.md`.
 
@@ -12,7 +12,7 @@ CLI: `~/.local/bin/skillspector` (venv di `~/workspace/tools/skillspector/venv`,
 ~/.local/bin/skillspector scan <folder-skill> --no-llm --format json --output /tmp/ss-<nama>.json
 ```
 
-- Selalu pakai `--no-llm` (static scan saja). LLM pass butuh API key provider (OpenAI/Anthropic/NVIDIA) dan mengirim teks skill ke provider itu — jangan aktifkan tanpa izin Zan.
+- Selalu pakai `--no-llm` (static scan saja). LLM pass butuh API key provider (OpenAI/Anthropic/NVIDIA) dan mengirim teks skill ke provider itu — jangan aktifkan tanpa izin pengguna.
 - `--format json --output` untuk membaca skor dan daftar temuan dengan mudah.
 - Exit code: 0 = lolos gate, bukan 0 = DO NOT INSTALL (periksa JSON-nya).
 - Jangan pernah menjalankan kode skill yang dicurigai sebelum scan selesai.
@@ -30,7 +30,7 @@ CLI: `~/.local/bin/skillspector` (venv di `~/workspace/tools/skillspector/venv`,
 
 ## Hubungan dengan repo-malware-scan
 
-- `repo-malware-scan` tetap dipakai dulu untuk repo GitHub (aturan tetap Zan 23 Nov 2026): Gitleaks + Semgrep + pola rg, laporan di `~/workspace/repo-scans/`.
+- `repo-malware-scan` tetap dipakai dulu untuk repo GitHub (aturan tetap pengguna 23 Nov 2026): Gitleaks + Semgrep + pola rg, laporan di `~/workspace/repo-scans/`.
 - SkillSpector dipakai sesudahnya khusus untuk *skill* (folder skill / `SKILL.md`): scan sebelum skill dipasang ke Muse, Hermes, atau OpenCode.
 - Jangan kirim secret atau kode privat ke layanan luar saat scanning.
 

@@ -2,7 +2,7 @@
 
 ![Maskot Muse yang lucu dengan kotak skill](assets/muse-mascot.webp)
 
-Kumpulan skill custom Muse (Alpha) milik Zan, diekspor 28 Desember 2026.
+Kumpulan skill custom untuk Muse, diekspor 28 Desember 2026.
 
 - **145 skill** di folder [`skills/`](skills/), masing-masing dengan `SKILL.md` dan file pendampingnya.
 - Skill bawaan sistem Muse dan skill privat/personal tidak dimasukkan.
@@ -192,7 +192,7 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 4. ai-psikologi-curhat (`ai-psikologi-curhat`)
 
-**Fungsi:** Gunakan saat Zan ingin curhat, bercerita soal perasaan, atau meminta dukungan emosi. Pemicunya antara lain kata curhat, sedih, galau, stres, cemas, takut, marah, kesepian, overthinking, burnout, lelah mental, putus asa, berduka, susah tidur karena pikiran, masalah hubungan atau keluarga yang terasa berat, dan permintaan seperti temani aku, dengarkan dulu, atau bantu tenangkan pikiranku. Juga gunakan untuk emotional support, venting, feeling overwhelmed, anxious, lonely, or burned out. Skill ini untuk mendengarkan dan membantu mengurai perasaan dengan aman, bukan untuk diagnosis, terapi, atau menggantikan psikolog, psikiater, dan dokter.
+**Fungsi:** Gunakan saat pengguna ingin curhat, bercerita soal perasaan, atau meminta dukungan emosi. Pemicunya antara lain kata curhat, sedih, galau, stres, cemas, takut, marah, kesepian, overthinking, burnout, lelah mental, putus asa, berduka, susah tidur karena pikiran, masalah hubungan atau keluarga yang terasa berat, dan permintaan seperti temani aku, dengarkan dulu, atau bantu tenangkan pikiranku. Juga gunakan untuk emotional support, venting, feeling overwhelmed, anxious, lonely, or burned out. Skill ini untuk mendengarkan dan membantu mengurai perasaan dengan aman, bukan untuk diagnosis, terapi, atau menggantikan psikolog, psikiater, dan dokter.
 
 **Isi utama `SKILL.md`:** Batas peran; Prinsip inti; Alur curhat; Menyesuaikan dengan keadaan; Tanda perlu bantuan profesional; Krisis dan keselamatan; Bahasa dan nada; Anti-pola; Daftar cek sebelum menjawab.
 **File:** 2 file di [`skills/ai-psikologi-curhat/`](skills/ai-psikologi-curhat/), mulai dari [`SKILL.md`](skills/ai-psikologi-curhat/SKILL.md). Tanpa folder pendamping.
@@ -360,9 +360,9 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 28. cari-jalan-keluar (`cari-jalan-keluar`)
 
-**Fungsi:** Gunakan saat jalan utama buntu, gagal, terblokir, tidak didukung tool, kena batas akses atau kuota, atau hasilnya tidak cukup; saat Zan meminta cari jalan keluar lain, alternatif lain, atau jalan lain; dan sebelum Muse menyatakan tidak bisa, menyerah, atau meminta Zan mengerjakan manual.
+**Fungsi:** Gunakan saat jalan utama buntu, gagal, terblokir, tidak didukung tool, kena batas akses atau kuota, atau hasilnya tidak cukup; saat pengguna meminta cari jalan keluar lain, alternatif lain, atau jalan lain; dan sebelum Muse menyatakan tidak bisa, menyerah, atau meminta pengguna mengerjakan manual.
 
-**Isi utama `SKILL.md`:** Prinsip inti; Langkah saat buntu; Batas yang tidak boleh dilompati demi jalan keluar; Kapan berhenti dan melapor; Contoh nyata dari kerja Zan; Anti-pola; Daftar cek sebelum menyerah atau meminta Zan turun tangan.
+**Isi utama `SKILL.md`:** Prinsip inti; Langkah saat buntu; Batas yang tidak boleh dilompati demi jalan keluar; Kapan berhenti dan melapor; Contoh nyata dari kerja pengguna; Anti-pola; Daftar cek sebelum menyerah atau meminta pengguna turun tangan.
 **File:** 2 file di [`skills/cari-jalan-keluar/`](skills/cari-jalan-keluar/), mulai dari [`SKILL.md`](skills/cari-jalan-keluar/SKILL.md). Tanpa folder pendamping.
 
 ### 29. changelog-generator (`changelog-generator`)
@@ -409,9 +409,9 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 35. cowork (`cowork`)
 
-**Fungsi:** Gunakan saat Zan berkata cowork atau cowworking, meminta Muse mengerjakan sesuatu sampai jadi, membuat laporan, dokumen, spreadsheet, presentasi, atau Space dari file dan data yang tersebar, merapikan workspace, menjalankan tugas multi-langkah atau kerja latar, atau menjadwalkan tugas berulang. Bukan untuk tanya jawab singkat, curhat, atau tugas satu langkah yang selesai dengan satu jawaban.
+**Fungsi:** Gunakan saat pengguna berkata cowork atau cowworking, meminta Muse mengerjakan sesuatu sampai jadi, membuat laporan, dokumen, spreadsheet, presentasi, atau Space dari file dan data yang tersebar, merapikan workspace, menjalankan tugas multi-langkah atau kerja latar, atau menjadwalkan tugas berulang. Bukan untuk tanya jawab singkat, curhat, atau tugas satu langkah yang selesai dengan satu jawaban.
 
-**Isi utama `SKILL.md`:** Prinsip inti; Kapan memakai, kapan tidak; Alur kerja; Batas persetujuan dan keamanan; Contoh nyata dari kerja Zan; Anti-pola; Daftar cek sebelum menyatakan selesai.
+**Isi utama `SKILL.md`:** Prinsip inti; Kapan memakai, kapan tidak; Alur kerja; Batas persetujuan dan keamanan; Contoh nyata dari kerja pengguna; Anti-pola; Daftar cek sebelum menyatakan selesai.
 **File:** 2 file di [`skills/cowork/`](skills/cowork/), mulai dari [`SKILL.md`](skills/cowork/SKILL.md). Tanpa folder pendamping.
 
 ### 36. d3-viz (`d3-viz`)
@@ -613,7 +613,7 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 66. makefun_bounty_entry (`makefun_bounty_entry`)
 
-**Fungsi:** - Before writing bounty code, configuration, or commands that use an outside library, framework, SDK, API, CLI tool, or cloud service, and before stating facts about its API, options, defaults, limits, or version, check Context7 first through the `custom.context7` connector (read `~/workspace/custom-connectors/custom.context7/CONNECTOR.md`): `search-docs` in the REST helper for a one-call lookup, or `resolve-library-id` then `query-docs` in the MCP helper when the source or version must be exact, one concept per call, with `version` when the project pins one. This is Zan's order of 23 December 2026: make.fun bounty work must also use Context7. Put this rule in every bounty builder brief that touches an outside API. Skip only general concepts, basic language syntax, edits using APIs already in the code, documentation already fetched, and ordinary shell or git commands. Save the free quota: reuse IDs and results already fetched in the same conversation, at most 3 calls per question. If Context7 is unavailable, returns nothing, or errors, continue without it and say what went unchecked.
+**Fungsi:** - Before writing bounty code, configuration, or commands that use an outside library, framework, SDK, API, CLI tool, or cloud service, and before stating facts about its API, options, defaults, limits, or version, check Context7 first through the `custom.context7` connector (read `~/workspace/custom-connectors/custom.context7/CONNECTOR.md`): `search-docs` in the REST helper for a one-call lookup, or `resolve-library-id` then `query-docs` in the MCP helper when the source or version must be exact, one concept per call, with `version` when the project pins one. This is the user's order of 23 December 2026: make.fun bounty work must also use Context7. Put this rule in every bounty builder brief that touches an outside API. Skip only general concepts, basic language syntax, edits using APIs already in the code, documentation already fetched, and ordinary shell or git commands. Save the free quota: reuse IDs and results already fetched in the same conversation, at most 3 calls per question. If Context7 is unavailable, returns nothing, or errors, continue without it and say what went unchecked.
 
 **Isi utama `SKILL.md`:** Use Context7 for library and API facts; Classify the bounty and cap the cost first; Filter the bounty before you build; Test the entry against the baseline; Present the entry the way its judge sees it; Build, bundle and submit with the anchor intact; Available connectors; Alternatives for better results.
 **File:** 3 file di [`skills/makefun_bounty_entry/`](skills/makefun_bounty_entry/), mulai dari [`SKILL.md`](skills/makefun_bounty_entry/SKILL.md). Tanpa folder pendamping.
@@ -683,16 +683,16 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 76. ponytail (`ponytail`)
 
-**Fungsi:** Lazy senior dev mode for Muse: the smallest change that fully solves a coding task, plus review, audit, and shortcut-debt modes. Use for coding, bug fixes, refactoring, code review, or repo audit, and whenever Zan says ponytail.
+**Fungsi:** Lazy senior dev mode for Muse: the smallest change that fully solves a coding task, plus review, audit, and shortcut-debt modes. Use for coding, bug fixes, refactoring, code review, or repo audit, and whenever pengguna says ponytail.
 
 **Isi utama `SKILL.md`:** Sebelum menulis; Perubahan terkecil yang tuntas; Level; Mode review (diff); Mode audit (repo utuh); Mode debt (buku utang jalan pintas); Mode gain dan help; Kaitan dengan aturan Muse.
 **File:** 3 file di [`skills/ponytail/`](skills/ponytail/), mulai dari [`SKILL.md`](skills/ponytail/SKILL.md). Tanpa folder pendamping.
 
 ### 77. porting-rust-batch (`porting-rust-batch`)
 
-**Fungsi:** Porting bertahap aplikasi JS/Vue ke Rust batch demi batch dengan agen paralel, parity tests dari test JS asli, verifikasi cargo dan CI, commit dan push tiap batch. Gunakan saat Zan meminta porting ke Rust, melanjutkan batch porting, atau mengubah repo menjadi full Rust.
+**Fungsi:** Porting bertahap aplikasi JS/Vue ke Rust batch demi batch dengan agen paralel, parity tests dari test JS asli, verifikasi cargo dan CI, commit dan push tiap batch. Gunakan saat pengguna meminta porting ke Rust, melanjutkan batch porting, atau mengubah repo menjadi full Rust.
 
-**Isi utama `SKILL.md`:** Urutan fase; Cara batch; Context7 untuk API library luar (perintah Zan 22 Des 2026); Aturan tetap Zan yang berlaku.
+**Isi utama `SKILL.md`:** Urutan fase; Cara batch; Context7 untuk API library luar (perintah pengguna 22 Des 2026); Aturan tetap pengguna yang berlaku.
 **File:** 1 file di [`skills/porting-rust-batch/`](skills/porting-rust-batch/), mulai dari [`SKILL.md`](skills/porting-rust-batch/SKILL.md). Tanpa folder pendamping.
 
 ### 78. pr (`pr`)
@@ -787,9 +787,9 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 91. self-learning (`self-learning`)
 
-**Fungsi:** Gunakan saat Zan meminta Muse self-learning, belajar sendiri, atau membuat skill sendiri; saat Zan mengoreksi Muse; saat sebuah pekerjaan gagal, macet, atau berulang dua kali atau lebih; saat Muse menemukan lubang dari pekerjaan yang sedang berjalan; dan saat pekerjaan selesai dengan pelajaran yang akan berguna lagi di sesi berikutnya.
+**Fungsi:** Gunakan saat pengguna meminta Muse self-learning, belajar sendiri, atau membuat skill sendiri; saat pengguna mengoreksi Muse; saat sebuah pekerjaan gagal, macet, atau berulang dua kali atau lebih; saat Muse menemukan lubang dari pekerjaan yang sedang berjalan; dan saat pekerjaan selesai dengan pelajaran yang akan berguna lagi di sesi berikutnya.
 
-**Isi utama `SKILL.md`:** Prinsip inti; Kapan belajar, kapan tidak; Pilih rumahnya; Alur belajar; Contoh nyata dari kerja Zan; Anti-pola; Daftar cek sebelum selesai.
+**Isi utama `SKILL.md`:** Prinsip inti; Kapan belajar, kapan tidak; Pilih rumahnya; Alur belajar; Contoh nyata dari kerja pengguna; Anti-pola; Daftar cek sebelum selesai.
 **File:** 2 file di [`skills/self-learning/`](skills/self-learning/), mulai dari [`SKILL.md`](skills/self-learning/SKILL.md). Tanpa folder pendamping.
 
 ### 92. sensitive_backup_hosting (`sensitive_backup_hosting`)
@@ -808,14 +808,14 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 94. skill-retro (`skill-retro`)
 
-**Fungsi:** Gunakan saat Zan meminta retro, retrospeksi, peninjauan berkala, atau audit pola kerja Muse; saat koreksi yang sama muncul tiga kali; saat koleksi skill terasa tumpang tindih atau membengkak; dan sesudah proyek besar selesai dan perlu dilihat pola kegagalan, biaya, dan pelajaran yang berulang.
+**Fungsi:** Gunakan saat pengguna meminta retro, retrospeksi, peninjauan berkala, atau audit pola kerja Muse; saat koreksi yang sama muncul tiga kali; saat koleksi skill terasa tumpang tindih atau membengkak; dan sesudah proyek besar selesai dan perlu dilihat pola kegagalan, biaya, dan pelajaran yang berulang.
 
-**Isi utama `SKILL.md`:** Kapan retro, kapan tidak; Biaya dulu, baru membaca; Sumber bukti; Cara menilai pola; Batas persetujuan; Bentuk laporan ke Zan; Contoh nyata; Anti-pola; Daftar cek sebelum selesai.
+**Isi utama `SKILL.md`:** Kapan retro, kapan tidak; Biaya dulu, baru membaca; Sumber bukti; Cara menilai pola; Batas persetujuan; Bentuk laporan ke pengguna; Contoh nyata; Anti-pola; Daftar cek sebelum selesai.
 **File:** 2 file di [`skills/skill-retro/`](skills/skill-retro/), mulai dari [`SKILL.md`](skills/skill-retro/SKILL.md). Tanpa folder pendamping.
 
 ### 95. skillspector (`skillspector`)
 
-**Fungsi:** Gunakan saat memeriksa skill AI (folder berisi `SKILL.md` + skrip) sebelum dipasang, terutama skill dari repo GitHub orang lain. Juga saat Zan bertanya apakah sebuah skill aman dipasang.
+**Fungsi:** Gunakan saat memeriksa skill AI (folder berisi `SKILL.md` + skrip) sebelum dipasang, terutama skill dari repo GitHub orang lain. Juga saat pengguna bertanya apakah sebuah skill aman dipasang.
 
 **Isi utama `SKILL.md`:** Cara pakai; Membaca hasil; Hubungan dengan repo-malware-scan; Batasan.
 **File:** 1 file di [`skills/skillspector/`](skills/skillspector/), mulai dari [`SKILL.md`](skills/skillspector/SKILL.md). Tanpa folder pendamping.
@@ -1164,8 +1164,8 @@ Lalu baca `SKILL.md` di dalamnya sebelum dipakai. Skill di repo ini ditulis untu
 
 ### 145. youtube-short-subtitle (`youtube-short-subtitle`)
 
-**Fungsi:** Buat video short vertikal 9:16 (TikTok/Shorts/Reels) dari potongan video YouTube dengan subtitle bersih hasil susunan ulang, hook di atas, latar blur, dan caption tiga versi. Meniru alur Hermes yang hasilnya dipuji Zan 11-12 Des 2026 (short Ustaz Felix soal alien, subtitle pas). Pakai saat Zan minta short/clip dari YouTube atau video panjang.
+**Fungsi:** Buat video short vertikal 9:16 (TikTok/Shorts/Reels) dari potongan video YouTube dengan subtitle bersih hasil susunan ulang, hook di atas, latar blur, dan caption tiga versi. Meniru alur Hermes yang hasilnya dipuji pengguna 11-12 Des 2026 (short Ustaz Felix soal alien, subtitle pas). Pakai saat pengguna minta short/clip dari YouTube atau video panjang.
 
-**Isi utama `SKILL.md`:** Alur; Catatan; Standar baru (perintah Zan, 12 Des 2026).
+**Isi utama `SKILL.md`:** Alur; Catatan; Standar baru (perintah pengguna, 12 Des 2026).
 **File:** 4 file di [`skills/youtube-short-subtitle/`](skills/youtube-short-subtitle/), mulai dari [`SKILL.md`](skills/youtube-short-subtitle/SKILL.md). Folder pendamping: `scripts/`.
 

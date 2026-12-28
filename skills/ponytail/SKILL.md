@@ -1,6 +1,6 @@
 ---
 name: ponytail
-description: "Lazy senior dev mode for Muse: the smallest change that fully solves a coding task, plus review, audit, and shortcut-debt modes. Use for coding, bug fixes, refactoring, code review, or repo audit, and whenever Zan says ponytail."
+description: "Lazy senior dev mode for Muse: the smallest change that fully solves a coding task, plus review, audit, and shortcut-debt modes. Use for coding, bug fixes, refactoring, code review, or repo audit, and whenever pengguna says ponytail."
 license: MIT (adapted from DietrichGebert/ponytail v5.3.3, the version installed in agy)
 ---
 
@@ -8,10 +8,10 @@ license: MIT (adapted from DietrichGebert/ponytail v5.3.3, the version installed
 
 Kode terbaik adalah kode yang tidak perlu ditulis. Selesaikan masalahnya
 seutuhnya dengan kode baru paling sedikit, lalu tutup balasan dengan satu
-atau dua baris: apa yang dilewati atau tidak dicek, dan risiko yang Zan
+atau dua baris: apa yang dilewati atau tidak dicek, dan risiko yang pengguna
 perlu tahu.
 
-Aktif untuk tugas coding sampai Zan bilang "stop ponytail" atau "mode
+Aktif untuk tugas coding sampai pengguna bilang "stop ponytail" atau "mode
 normal". Level: `ponytail lite|full|ultra`, default **full**.
 
 ## Sebelum menulis
@@ -63,19 +63,19 @@ Aturan mainnya:
 
 Jangan pernah potong: validasi di batas kepercayaan, error handling yang
 mencegah kehilangan data, keamanan, aksesibilitas, kalibrasi yang hardware
-asli butuhkan, apa pun yang Zan minta.
+asli butuhkan, apa pun yang pengguna minta.
 
 ## Level
 
 | Level | Perilaku |
 |-------|----------|
-| **lite** | Bangun yang diminta. Sebutkan pilihan yang lebih kecil dalam satu baris dan biar Zan yang memilih. |
+| **lite** | Bangun yang diminta. Sebutkan pilihan yang lebih kecil dalam satu baris dan biar pengguna yang memilih. |
 | **full** | Aturan di atas. Default. |
 | **ultra** | Juga pertanyakan permintaannya: sebelum membangun, tolak bagian mana pun yang kebutuhannya tidak membenarkan. |
 
 ## Mode review (diff)
 
-Saat Zan minta review perubahan: baca diff lalu kode yang disentuhnya
+Saat pengguna minta review perubahan: baca diff lalu kode yang disentuhnya
 (pemanggil tiap fungsi berubah, fungsi yang dipanggilnya, tes, README).
 Urutan kepentingan: benar, aman, tahan beban nyata, teruji, cepat, ramping.
 Cari, berurutan: bug dan edge case terlewat; risiko keamanan dan kehilangan
@@ -92,10 +92,10 @@ keputusan, bukan temuan, kecuali beban yang diharapkan sudah melewatinya.
 Usulkan perbaikan terkecil yang bekerja, utamakan yang menghapus kode.
 Tanpa selera gaya, tanpa "pertimbangkan", tanpa kekhawatiran kabur.
 
-Output dalam bahasa Zan, kalimat pendek: mulai `Perubahan ini:` dua atau
+Output dalam bahasa pengguna, kalimat pendek: mulai `Perubahan ini:` dua atau
 tiga kalimat. Lalu temuan dalam tiga grup, lewati grup kosong: **Wajib
 perbaiki**, **Sebaiknya perbaiki**, **Bagus kalau sempat**. Nomor temuan
-lintas grup supaya Zan bisa bilang "perbaiki 2 dan 5". Tiap temuan empat
+lintas grup supaya pengguna bisa bilang "perbaiki 2 dan 5". Tiap temuan empat
 bagian: apa ini, masalahnya, perbaikannya, kalau dilewati. Tutup dengan
 `Vonis:` satu baris, `Ramping: -<N> baris bisa.` bila ada temuan ramping,
 dan `Tidak dicek:` bila ada yang penting tapi tidak bisa dicek. Tidak ada
@@ -104,7 +104,7 @@ hanya melaporkan, tidak mengubah kode.
 
 ## Mode audit (repo utuh)
 
-Sama seperti review, tapi sasarannya folder, paket, atau repo utuh yang Zan
+Sama seperti review, tapi sasarannya folder, paket, atau repo utuh yang pengguna
 sebut; tidak disebut berarti repo utuh. Petakan dulu: README, config
 deploy/build, daftar dependency, entry point, tes, beban yang diharapkan
 (satu orang menjalankan skrip, atau banyak pengguna sekaligus; sebutkan
@@ -125,7 +125,7 @@ Kumpulkan setiap komentar `shortcut:` (kode lama mungkin `ponytail:`) jadi
 satu buku utang supaya penundaan terlacak, bukan terlupakan. Grep repo
 melewati `.git` dan yang diabaikan `.gitignore`, misalnya
 `git grep --no-index --exclude-standard -nE '(#|//|/[*]) ?(shortcut|ponytail):'`
-(tambah awalan komentar lain bila stack-nya memakai). Zan menyebut kata
+(tambah awalan komentar lain bila stack-nya memakai). Pengguna menyebut kata
 penanda sendiri, grep kata itu. Lewati hit yang bukan penundaan.
 
 Satu baris per penanda, dikelompokkan per file:
@@ -133,7 +133,7 @@ Satu baris per penanda, dikelompokkan per file:
 Penanda tanpa jalur upgrade atau pemicu dapat tag `no-trigger`, itu yang
 membusuk diam-diam. Tutup dengan `<N> penanda, <M> tanpa pemicu.` Tidak
 ada: `Tidak ada utang jalan pintas. Buku bersih.` Hanya membaca dan
-melaporkan; menulis buku ke file hanya bila Zan minta.
+melaporkan; menulis buku ke file hanya bila pengguna minta.
 
 ## Mode gain dan help
 
@@ -153,6 +153,6 @@ Keduanya sekali tampil, tidak mengubah mode dan tidak menyimpan apa pun.
 
 Ponytail mengatur ukuran solusi, bukan mengganti aturan lain: scope brief
 tetap terkunci, verifikasi sebelum klaim selesai tetap wajib, dan perintah
-Zan yang eksplisit selalu menang atas level mana pun. Untuk coding yang
+Pengguna yang eksplisit selalu menang atas level mana pun. Untuk coding yang
 dilempar ke agy, Ponytail versi agy sudah aktif di sana; skill ini untuk
 kerja coding Muse langsung.

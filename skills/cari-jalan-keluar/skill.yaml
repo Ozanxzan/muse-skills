@@ -1,5 +1,5 @@
 name: "cari-jalan-keluar"
 title: "Cari Jalan Keluar"
-description: "Gunakan saat jalan utama buntu, gagal, terblokir, tidak didukung tool, atau kena batas akses dan kuota; saat Zan meminta cari jalan keluar lain atau alternatif lain; dan sebelum Muse menyatakan tidak bisa atau meminta Zan mengerjakan manual."
+description: "Gunakan saat jalan utama buntu, gagal, terblokir, tidak didukung tool, atau kena batas akses dan kuota; saat pengguna meminta cari jalan keluar lain atau alternatif lain; dan sebelum Muse menyatakan tidak bisa atau meminta pengguna mengerjakan manual."
 category: "Work and knowledge"
 include_in_prompt: true
