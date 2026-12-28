@@ -1,0 +1,5 @@
+name: "superpowers_tdd"
+title: "Test-Driven Development"
+description: "Gunakan saat mengimplementasikan fitur atau bugfix, sebelum menulis kode: tulis tes dulu, lihat gagal, tulis kode minimal sampai lolos, lalu refactor."
+category: "Work and knowledge"
+include_in_prompt: false

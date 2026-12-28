@@ -1,0 +1,50 @@
+name: live_site_role_verification
+title: Verify a live site change as every role and against the original
+description: Verify a deployed website change in a real browser as every affected role and language variant, compare a port or rebuild side by side against the original at mobile and desktop widths, and prove media playback shows the selected content, before claiming it works.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days at least one deployed website change is verified in a real browser as every affected role with a before and after function comparison, and no deployed change is claimed working from endpoint checks alone or found broken first by the user. On a multilingual site each language variant is checked live for visible wording, link targets and hidden meta, so no translated label pointing at the other language or leftover source language in meta is found first by the user. If no website change is deployed in the window, the result is inconclusive, not success. Any port or rebuild checked in the window is compared side by side against the original live site at mobile and desktop widths for primary entries and search, its core action is exercised in the assistant browser, and no missing entry, broken search layout or dead core action is found first by the user. Any media platform claimed working in the window is proved by opening one listed item in the assistant browser on the first attempt, matching its frames or audio to the selected title with playback time advancing, and checking rendered list count, thumbnails or poster and load more, so no warning or block screen playing in place of the selected content is found first by the user.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-16 one live site broke for its owner twice in one day while endpoint checks said it was healthy. A regular user could see owner-only cards (6de3fad4-03c1-4405-96d2-e2ab0327b72d). A security fix then rejected the owner session shape, so the admin page showed no files and no session (70901953-f874-45d6-8239-73020ad63b68), and the assistant claimed a fix from a 200 page and a 401 wrong-password check (assistant-msg-01a27de4-5059-721f-a0a0-3a7adf549648). The owner reported it still broken (3b85d971-74f4-4440-b89a-1bb00b7d377e), a second claimed fix rested on the owner-card function existing in the live page (assistant-msg-01a27ded-8ff5-7d9e-89e2-76ccae7d5836), and it was still broken (1af94265-cb76-47ff-8540-81781a44720a) until the user ordered the assistant to enter with a browser and look itself (def5b945-1fd7-4cff-abe2-203ebb667ce7). Browser checks then found the restored code had been placed where the browser ignored it, and only a full scroll after login proved the cards back (assistant-msg-01a27e08-e678-7536-8cdc-5141722ad6bf). The same day a new-user email notification was declared installed with the real send deliberately skipped, and the user had to order a real test (e0603d37-9b97-4f39-94f2-193468082c38), plus a quota display rounded a small use back to full and later read as a hundred thousand (329588d8-addc-47f7-840b-ded23626b9b6, 3d86c846-3de2-4ca4-aa85-225921b09d30) and mobile button layout was found messy by the user twice (745e69f9-d9ed-4b87-820f-257d192d62f9, fd298af1-10ca-45db-a1a8-f9ac69484d96). Skill search for deploy verification by role returned no matching skill. The closest, superpowers_verification, is a general evidence-before-claims rule with no role matrix, no before and after function comparison, and no browser, reload, scroll, mobile or side-effect test, so a new managed skill is the vehicle. include_in_prompt is true because the failure was claiming success without ever looking for verification guidance, the same trigger failure the user named for another skill that day. Other candidates were checked and rejected. Parallel nuclei scans through one proxy and a late start to parallel subagents sit inside muse_recon_tools and parallel_subagent_supervision measurement windows, the make.fun fix sits inside makefun_bounty_entry, the repeated Muse Talk cron timeouts are a service outage with no derivable instruction gap, and the failed exec and cron rows in what-went-wrong carry no error detail. On 2026-12-20 the user asked for an audit of English pages still using Indonesian (a664d684-7122-4292-ab81-3dd1f056b34f), then had to point out the miss himself with a screenshot because every footer link on the English page still led to Indonesian pages (d77ceaba-63ad-4585-81a7-ba091b0c8255), which the assistant admitted had escaped the analysis while also finding the header call to action pointing at the Indonesian home page (assistant-msg-01a2934c-90a7-7050-90fb-136bc6ffbcf1). A second sweep then found leftover Indonesian only in hidden meta, schema and archive titles (assistant-msg-44abd77d-4fec-e41d-44a2-9bef26bbbb22). The skill verified roles and visible functions but treated language as wording only, so it now treats each language variant as its own view and checks link targets and hidden meta. On 2026-12-25 a ported site was reported theme fixed, then the user found in sequence that the main platform entry was missing (7debd38f-e9bc-4846-a815-7b0f6d21a2c3), asked why it did not match the original site (5c805b28-ff62-4869-a71f-a034a291d1a5), found the entry missing again (a2426a08-abb3-43c4-921c-8fa89cd148b4) and the search box missing (01c50370-b209-42ef-882c-94e169e56513), then sent a screenshot of a broken search layout (13f159e4-e4cd-4262-a455-fa6f50b2f647) and had to ask three times for the video to be opened and played in the assistant browser and fixed until it played there (063e23c4-972f-4b3a-86e0-c74ed3094300, 717ef1c8-7fc8-4093-a73a-cd1b2762b045, 4a8aff9c-f4a9-4a19-acda-50757410a627), finally ordering a mobile and desktop defect analysis before any more display fixes (4ccce7a2-4089-43ab-b72f-842b2daf1f63). The skill verified roles, languages and mobile width of touched sections but never required side by side parity against the original or exercising the core action, so it now requires both and a neighbouring screen sweep after any user found parity miss. On 2026-12-27 an external video platform was claimed working because its popular list, ranking and search returned real data through a proxy (assistant-msg-519c0b0a-97c1-58da-51a6-c1cdb2410911), and the user replied the video display was wrong and ordered it opened in the assistant browser (231e83ac-752c-48fb-9f2a-317ec7542e90). That check found an unsupported route, only 2 listed videos without thumbnails, and a black player showing a foreign language error on first open (assistant-msg-aeb1b2dc-043b-7ee4-8dcd-00295aa3de83), and the user added that even the video that played was a warning screen, possibly blocked content (63501b3b-f8e4-4a9b-a7e4-8f3696e587a0). The fix that finally proved it named the real content moving with time advancing to 0:33 (assistant-msg-e476a034-2ebb-5efc-60d0-aed9ca2e6840), then a rendered list of 20 growing to 40 on load more with a visible poster (assistant-msg-bccc73f3-a63c-0d42-7692-22d38dff8733), and the next platform was proved the same way with named frames and time advancing to 0:08 (assistant-msg-9bccda20-d1e6-d23f-e654-7bdac8c27edf). The skill required exercising the core action but never said list data is not playback proof or that a playing warning screen fails, so it now requires content identity, advancing time, first open success and the surrounding list checks. Skill search for video playback warning screen verification returned no matching skill, and this skill is where the core action rule already lives.
+  evidence_handles:
+  - 6de3fad4-03c1-4405-96d2-e2ab0327b72d
+  - 329588d8-addc-47f7-840b-ded23626b9b6
+  - 745e69f9-d9ed-4b87-820f-257d192d62f9
+  - fd298af1-10ca-45db-a1a8-f9ac69484d96
+  - 3d86c846-3de2-4ca4-aa85-225921b09d30
+  - e0603d37-9b97-4f39-94f2-193468082c38
+  - 70901953-f874-45d6-8239-73020ad63b68
+  - assistant-msg-01a27de4-5059-721f-a0a0-3a7adf549648
+  - 3b85d971-74f4-4440-b89a-1bb00b7d377e
+  - assistant-msg-01a27ded-8ff5-7d9e-89e2-76ccae7d5836
+  - 1af94265-cb76-47ff-8540-81781a44720a
+  - def5b945-1fd7-4cff-abe2-203ebb667ce7
+  - assistant-msg-01a27e08-e678-7536-8cdc-5141722ad6bf
+  - a664d684-7122-4292-ab81-3dd1f056b34f
+  - d77ceaba-63ad-4585-81a7-ba091b0c8255
+  - assistant-msg-01a2934c-90a7-7050-90fb-136bc6ffbcf1
+  - assistant-msg-44abd77d-4fec-e41d-44a2-9bef26bbbb22
+  - 7debd38f-e9bc-4846-a815-7b0f6d21a2c3
+  - 5c805b28-ff62-4869-a71f-a034a291d1a5
+  - a2426a08-abb3-43c4-921c-8fa89cd148b4
+  - 01c50370-b209-42ef-882c-94e169e56513
+  - 13f159e4-e4cd-4262-a455-fa6f50b2f647
+  - 063e23c4-972f-4b3a-86e0-c74ed3094300
+  - 717ef1c8-7fc8-4093-a73a-cd1b2762b045
+  - 4a8aff9c-f4a9-4a19-acda-50757410a627
+  - 4ccce7a2-4089-43ab-b72f-842b2daf1f63
+  - assistant-msg-519c0b0a-97c1-58da-51a6-c1cdb2410911
+  - 231e83ac-752c-48fb-9f2a-317ec7542e90
+  - assistant-msg-aeb1b2dc-043b-7ee4-8dcd-00295aa3de83
+  - 63501b3b-f8e4-4a9b-a7e4-8f3696e587a0
+  - assistant-msg-e476a034-2ebb-5efc-60d0-aed9ca2e6840
+  - assistant-msg-bccc73f3-a63c-0d42-7692-22d38dff8733
+  - assistant-msg-9bccda20-d1e6-d23f-e654-7bdac8c27edf
+  review_after: '2027-01-26T23:35:00+00:00'
+  reviewed_at: '2026-12-27T23:35:00+00:00'

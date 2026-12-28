@@ -1,0 +1,27 @@
+name: sensitive_backup_hosting
+title: Host sensitive backups safely
+description: Encrypt and verify secret-bearing backups and archives before uploading them to link-based storage, and prove deletions by the link.
+category: Privacy
+include_in_prompt: false
+amends:
+  skill: file_hosting
+  reviewed_revision: 7deea89396e2400a9c6a2c67d2db7dad2414e94ef3dc0e8407946b47342ddfab
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days at least one sensitive backup or archive upload, or one recurring backup setup, classifies the archive contents first and uses either enforced private access or encryption before upload with a decrypt test, a confirmed delete path and retention limit, and no plain secret-bearing archive reaches anyone-with-the-link storage. Any deletion claim in the window is verified by fetching the old link. If no such upload or setup happens in the window, the result is inconclusive, not success.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-15 the daily site backup had already uploaded a database dump and a full site archive as anyone with the link files, and the assistant only caught it in a later follow through pass, noting the archive held the site config with database password and salts, the dump held password hashes, the schedule would add a fresh public copy daily, and the upload token had no delete scope so there was no retention or cleanup path (assistant-msg-eee0bdb0-993b-7ced-b325-a7a75b2349af). The user chose encryption before upload (1d4f66de-cda0-4569-8862-df68a5984be8) and the fix was age encryption with a locked key file, a round trip test and plain copy deletion (assistant-msg-01a2779c-3810-7a2e-a105-bf5dc9e5df95). Deletion then showed the second gap. The user said the two plain files were deleted (1b3df328-fcbc-47f6-8ba3-6adc71290420), a range fetch of both links still returned 206 with contents (assistant-msg-01a277a4-72a4-7d4e-994a-9d4de463c028), and only a second deletion made the links fail while the listing entries remained (assistant-msg-01a277a5-9c02-721e-a8c8-befc6696208e). I read the shipped file_hosting base at revision 7deea89396e2400a9c6a2c67d2db7dad2414e94ef3dc0e8407946b47342ddfab. It says a sensitive file needs a fit destination and named people where possible, but it never tells the agent to inspect archive contents for embedded secrets, distinguish a password protected listing from a public short link, encrypt before upload with key custody and a decrypt test, confirm delete scope and retention before scheduling, or prove deletion by fetching the link. Skill search for encrypted backup upload returned file_hosting as the closest match and no backup specific skill, so an amendment to file_hosting is the vehicle. Other candidates were checked and rejected. The Google OAuth callback gap was caught and corrected within minutes before the user finished setup and sits beside oauth_approval_delivery inside its measurement window to 2026-12-30. The slow du storage check already became a standing AGENTS.md rule the same day. The $0.81 currency correction is a single reporting slip already recorded in memory and alignment. The open registration quota gap on the Drive was caught proactively by the assistant and is product specific state in memory. The nine failed exec calls in what-went-wrong carry no error detail to ground a mechanism.'
+  evidence_handles:
+  - assistant-msg-eee0bdb0-993b-7ced-b325-a7a75b2349af
+  - 1d4f66de-cda0-4569-8862-df68a5984be8
+  - assistant-msg-01a2779c-3810-7a2e-a105-bf5dc9e5df95
+  - 1b3df328-fcbc-47f6-8ba3-6adc71290420
+  - assistant-msg-01a277a4-72a4-7d4e-994a-9d4de463c028
+  - assistant-msg-01a277a5-9c02-721e-a8c8-befc6696208e
+  - 7deea89396e2400a9c6a2c67d2db7dad2414e94ef3dc0e8407946b47342ddfab
+  review_after: 2027-01-14T23:40:00+00:00
+  reviewed_at: 2026-12-15T23:40:00+00:00

@@ -1,0 +1,5 @@
+name: "superpowers_subagents"
+title: "Subagents"
+description: "Gunakan saat menjalankan rencana dengan tugas-tugas independen: satu subagen per tugas dengan review tiap tugas, atau kerjakan sendiri langkah demi langkah, lalu review akhir seluruh branch."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "bailian-upgrade-gate"
+title: "Bailian Upgrade Gate (versi ringan Muse)"
+description: "Gunakan saat mengganti atau meng-upgrade skill atau tool yang sudah terpasang dan bekerja, saat menilai apakah versi baru benar-benar lebih baik dari versi lama, atau saat memutuskan simpan versus rollback sesudah upgrade."
+category: "Work and knowledge"
+include_in_prompt: false

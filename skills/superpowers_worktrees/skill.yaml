@@ -1,0 +1,5 @@
+name: "superpowers_worktrees"
+title: "Git Worktrees"
+description: "Gunakan saat memulai pekerjaan fitur atau sebelum menjalankan rencana: pastikan ada workspace terisolasi di branch terpisah dan verifikasi baseline tes bersih."
+category: "Work and knowledge"
+include_in_prompt: false

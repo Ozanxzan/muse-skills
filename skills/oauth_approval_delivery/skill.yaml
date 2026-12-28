@@ -1,0 +1,27 @@
+name: oauth_approval_delivery
+title: OAuth approval link delivery
+description: Deliver an OAuth approval link the user can open and complete on a phone, without hand-crafting the approval URL.
+category: Learning and customization
+include_in_prompt: false
+amends:
+  skill: custom_connector_setup
+  reviewed_revision: b0c54815a340a99e8eb59eaa7b5133f94ca28272199f4d0e9cffa5186e068fa7
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: By 2026-12-30, one OAuth reconnect completes with no second link and no hand-built redirect. No reconnect in the window means inconclusive, not success, and the amendment is not retired for disuse alone.
+    window_days: 18
+  needs_review: false
+  rationale: 'Amendment to custom_connector_setup, first reviewed against base revision bf8683b2a87bbfbe76277599919c240b880fde0d3bc3b38ee82c4ffb8d418f87 on 2026-12-18 and renewed against base revision b0c54815a340a99e8eb59eaa7b5133f94ca28272199f4d0e9cffa5186e068fa7 on 2026-12-22. The new base covers least scope, following the guidance credentials.request_api_access returns, and proving access with a harmless read, but it still does not forbid hand built approval URLs or redirect pages, deduplicate the scope list, forbid resending a failed link, or offer the phone browser takeover fallback. This amendment carries those corrections, so it stays until the base includes them.'
+  review_after: 2026-12-30T11:25:36.870157+00:00
+  reviewed_at: 2026-12-21T23:35:00+00:00
+  evidence_handles:
+  - be99489c3fa615c774315d25dc7abfe05296e2df1dda86c89dc7f328abf9e5f9
+  - 62f60b0d49bd56a5ffb2d41adcb8b054a966834facbc63b8794d599e9f4fcdee
+  - /home/hatch/workspace/custom-skills/oauth_approval_delivery/SKILL.md
+  - /opt/muse/skills/custom-connector-setup/SKILL.md
+  - bf8683b2a87bbfbe76277599919c240b880fde0d3bc3b38ee82c4ffb8d418f87
+  - b0c54815a340a99e8eb59eaa7b5133f94ca28272199f4d0e9cffa5186e068fa7
+  run_id: sirun_35f7709e41204b0f9ed089593bcead76

@@ -1,0 +1,5 @@
+name: "ponytail"
+title: "Ponytail (versi Muse)"
+description: "Gunakan untuk tugas coding, perbaikan bug, refactor, review diff, atau audit repo: perubahan terkecil yang tuntas, tanpa abstraksi dan dependency yang tidak perlu, plus mode review, audit, dan buku utang jalan pintas. Juga saat Zan bilang ponytail."
+category: "Work and knowledge"
+include_in_prompt: false

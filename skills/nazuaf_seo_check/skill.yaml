@@ -1,0 +1,38 @@
+name: nazuaf_seo_check
+title: Check nazuaf.com SEO and Search Console indexing
+description: Check each new nazuaf.com article for slug, tags, categories, excerpt, SEO title, meta description, focus keyword, Open Graph and featured image, fix what is missing, get a nazuaf subdomain indexed through the matching Google Search Console property and sitemap, and keep the established report format with permalinks ready on request.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-f637d832-be3a-4228-af36-645ae35fa588
+  - assistant-msg-6d09621e-9c8b-4d84-aaf9-8af4ccaeba34
+  - assistant-msg-ca63726f-24ed-4eab-80a6-143359468761
+  - assistant-msg-75342728-e0f6-4d50-b429-301762de43d3
+  - assistant-msg-5204bd09-cfbe-8cb9-8d0b-83bded960698
+  - assistant-msg-544bf0f0-44ff-9429-6aa6-309b9d83a99b
+  - assistant-msg-c32eebe1-e67c-7999-fade-cbb9903905ff
+  - assistant-msg-75ac4882-8b20-c662-87d2-8468200d2632
+  - e36cc9e7-e2bb-4fc7-8b08-db2c58eedf81
+  - assistant-msg-e89c4e8a-1368-f2d2-c3da-8bcb88df40b0
+  - af576edb-9acf-460d-953f-11cfb80fa308
+  - 77299abf-e12b-4d12-9fdd-b9d099d23dc1
+  - f51dc4cd-6156-4465-a4fd-4935b328c81a
+  - assistant-msg-b1b2d33a-0902-4a7c-cd9a-47bbc6de3ace
+  - f2a43f30-d778-486e-a495-6789914f5b70
+  - ac65166c-ac45-468f-a30c-579df6e54aae
+  - 60d71920-9b5e-4a9e-967a-c5eb367cdb26
+  - b6140e0b-9f31-4fd1-b2c1-1b9d80217ffb
+  - c424e72d-b588-48f1-acd2-e3e22aa4ce49
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days the scheduled SEO checks complete with no recurrence of a ?p= canonical on any post, no empty og:image caused by dead Yoast meta, every checked article has its featured image verified live in the page, reports keep the established format the user chose on 2026-12-20 without a permalink added to every report, and any later link request is answered at once with the exact language version permalink. Any Search Console indexing work in the window establishes the existing properties and their types first, reads the exact property name from the user's screenshot before diagnosing verification, never copies a verification token between root and subdomain, and submits a subdomain sitemap from its matching URL-prefix property. If no new article is published and no indexing work happens in the window, the result is inconclusive, not success.
+    window_days: 30
+  rationale: 'The 2026-11-26 and 2026-11-27 SEO checks found three repeatable pitfalls fixed only after they reached live articles: draft canonicals poisoned with ?p= values (63 drafts), dead Yoast meta leaving og:image empty, and og:image alone not proving the featured image renders. The WordPress Direct connector doc is not loop-managed, so the durable vehicle is a new skill that preserves the check list and the three fixes for the six-times-daily check. On 2026-12-19 four scheduled reports named the checked article by id and title with no link (assistant-msg-5204bd09-cfbe-8cb9-8d0b-83bded960698, assistant-msg-544bf0f0-44ff-9429-6aa6-309b9d83a99b, assistant-msg-c32eebe1-e67c-7999-fade-cbb9903905ff, assistant-msg-75ac4882-8b20-c662-87d2-8468200d2632) and the worker report behind the last one carried no permalink either, so the user had to reply asking for the link (e36cc9e7-e2bb-4fc7-8b08-db2c58eedf81). The skill covered checking and fixing but said nothing about reporting. On 2026-12-20
+    the assistant offered adding a permalink to every report (assistant-msg-e89c4e8a-1368-f2d2-c3da-8bcb88df40b0) and the user declined it and said to leave the SEO report as it was (af576edb-9acf-460d-953f-11cfb80fa308). A later one word link request for one article (77299abf-e12b-4d12-9fdd-b9d099d23dc1) was answered with that article link and does not override the format choice, so the skill now keeps the established format, carries permalinks in the worker record, and sends one immediately when asked. On 2026-12-24 a subdomain blog was not indexed (f51dc4cd-6156-4465-a4fd-4935b328c81a) and the sitemap and robots fixes landed, but the Search Console guidance then went wrong three times. The assistant treated the failure as a token sitting on the root while the property was the subdomain and had the root token copied onto a subdomain TXT record (assistant-msg-b1b2d33a-0902-4a7c-cd9a-47bbc6de3ace), which still failed (f2a43f30-d778-486e-a495-6789914f5b70). The user then pointed out the screen still showed the root domain, not the blog (ac65166c-ac45-468f-a30c-579df6e54aae), and that the root domain property was already verified (60d71920-9b5e-4a9e-967a-c5eb367cdb26). Submitting the subdomain sitemap from that domain property was rejected as well (b6140e0b-9f31-4fd1-b2c1-1b9d80217ffb), and only a separate URL-prefix property verified with an HTML file succeeded with 32 discovered pages (c424e72d-b588-48f1-acd2-e3e22aa4ce49). Skill search for Search Console subdomain verification returned no matching skill, and this skill covered article fields but said nothing about property types, so it now covers indexing a subdomain and its description names Search Console so the search finds it.'
+  review_after: '2027-01-24T23:40:00+00:00'
+  needs_review: false
+  reviewed_at: '2026-12-24T23:40:00+00:00'
+  run_id: sirun_9912837522fe473b839259e1be4b2c12

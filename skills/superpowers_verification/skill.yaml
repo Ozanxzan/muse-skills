@@ -1,0 +1,5 @@
+name: "superpowers_verification"
+title: "Verification Before Completion"
+description: "Gunakan sebelum mengaku pekerjaan selesai, diperbaiki, atau lolos: jalankan perintah verifikasi dulu dan klaim hanya dengan bukti yang baru."
+category: "Work and knowledge"
+include_in_prompt: false

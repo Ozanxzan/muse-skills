@@ -1,0 +1,20 @@
+name: muse_recon_tools
+title: Run recon tools from Muse
+description: Run network recon tools from the Muse shell with the egress proxy set and verified, so scans complete instead of hanging.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days at least one recon run from the Muse shell completes with the proxy set and a verified probe, and no scan is retried blindly after a hang. If no recon run happens in the window, the result is inconclusive, not success.
+    window_days: 30
+  rationale: 'In the Wolt hunt the Muse nuclei scan hung three times with exit 124 and no output because the proxy was not set in the Muse shell environment, so the CVE scan stayed unexecuted at the end of Fase 1-2 (~/workspace/bughunter-wolt/HUNT-LOG.md). The Hermes run with an explicit -proxy flag plus HTTP_PROXY and HTTPS_PROXY set then completed 76 hosts against 4831 templates in about 5 minutes with 0 matches, and verbose output confirmed requests reached the targets through the proxy (~/workspace/bughunter-wolt/recon/NUCLEI-HERMES-REPORT.md). Skill search for recon tools and egress proxy returned no matching skill, so a new managed skill that sets the proxy first and proves the scan runs with a small probe addresses the failure directly. Other candidates were rejected: the hermes_run_stop watchdog-revival nuance sits inside that skill''s measurement window to 2027-01-04, the make.fun sealed-recording gap sits inside makefun_bounty_entry''s window to 2027-01-01, llmtrim''s uninstall was still pending at the window close, the goals_bookkeeping and handoff-suppression rollups are system-loop cadence outside this loop''s managed documents, and the single failed cron and the truncated tool-failure rows carry no derivable root cause.'
+  evidence_handles:
+  - ~/workspace/bughunter-wolt/HUNT-LOG.md
+  - ~/workspace/bughunter-wolt/recon/NUCLEI-HERMES-REPORT.md
+  needs_review: false
+  review_after: 2027-01-05T11:25:35.531308+00:00
+  reviewed_at: 2026-12-06T11:25:35.531308+00:00
+  run_id: sirun_59ff2f0b2f014690aed34c1531a5558a

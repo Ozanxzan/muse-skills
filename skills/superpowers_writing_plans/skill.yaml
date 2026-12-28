@@ -1,0 +1,5 @@
+name: "superpowers_writing_plans"
+title: "Writing Plans"
+description: "Gunakan saat ada spesifikasi untuk tugas multi-langkah, sebelum menyentuh kode: tulis rencana sebagai tugas-tugas kecil yang masing-masing punya tes dan hasil yang bisa diperiksa."
+category: "Work and knowledge"
+include_in_prompt: false

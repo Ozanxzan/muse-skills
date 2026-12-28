@@ -1,0 +1,5 @@
+name: "superpowers"
+title: "Superpowers"
+description: "Alur kerja utama: brainstorm dulu, tulis rencana, kerjakan dalam langkah kecil yang terverifikasi, dan verifikasi sebelum mengaku selesai."
+category: "Work and knowledge"
+include_in_prompt: true

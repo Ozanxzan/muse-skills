@@ -1,0 +1,5 @@
+name: "superpowers_debugging"
+title: "Systematic Debugging"
+description: "Gunakan saat menemukan bug, kegagalan tes, atau perilaku tak terduga, sebelum mengusulkan perbaikan: cari akar masalah dulu lewat empat fase, jangan menebak."
+category: "Work and knowledge"
+include_in_prompt: false

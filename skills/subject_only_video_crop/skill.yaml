@@ -1,0 +1,29 @@
+name: subject_only_video_crop
+title: Crop a video to one subject only
+description: Crop a long video to one person or subject only, dropping other segments and proving the crop width before the full render.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days at least one subject only crop of a long video states its estimate up front, proves the crop width on representative wide and close shots before the full render, and finishes in one full render with no re-render for width or leakage and no repeated estimate request from the user. If no such crop is requested in the window, the result is inconclusive, not success.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-21 a crop of one host started as a fixed side crop (a220e04b-364d-4a0a-89cc-c52f12402e4b), the user asked for an estimate (5d080b74-4bd5-429f-a00a-89b0f00e6189), then added that cutaway segments must be dropped so only the host remains (a511d7cb-1185-4a0e-be2e-849d8644e087, 6a88283d-4dd2-46ee-8116-3f65c27bb8c6) and asked for an estimate again (5ea0b6b3-2ea9-443c-9b4c-cc3a5ba34863). A second crop the same day was ordered tight to the subject only (e10936f4-bfe6-4ea3-87ed-f31fe75c9e8e), the user asked for an estimate a third time (8ef81709-ec22-407d-8640-3360aa31aa4f), then found the finished 480 wide crop too wide (74fd0e59-7505-4bd0-ac77-510a766e46f1), asked for delivery in chat (307f7efa-9abc-4708-aac6-bca70897a796) and whether rendering burns tokens (6ad1bda5-6b87-4b22-9306-d09bb75d6173), found other people still leaking into the 360 wide version (2546ba14-2970-4e49-b010-731894e4ca79), and ordered a third full render at 300 wide (6257f01d-a29f-433a-a285-a2c2ea5f442b). Skill search for cropping a video to one person returned js_animation_to_video, which covers canvas animation and narration, and analisa_gerak_video, which covers motion analysis, and neither covers segment selection, crop width proof or render estimates, so a new managed skill is the vehicle. Other candidates were checked and rejected. The GitHub organisation token push needed three round trips, but the lesson is already recorded in the custom.github-xzanoz connector doc. The Wayback archive failures were a service path fault with a manual save proving the service itself reachable. The escape room and MAILWIND work sits inside makefun_bounty_entry and its tappable approval box was used. The failed exec and image generation rows in what-went-wrong carry no error detail to ground a mechanism.'
+  evidence_handles:
+  - a220e04b-364d-4a0a-89cc-c52f12402e4b
+  - 5d080b74-4bd5-429f-a00a-89b0f00e6189
+  - a511d7cb-1185-4a0e-be2e-849d8644e087
+  - 6a88283d-4dd2-46ee-8116-3f65c27bb8c6
+  - 5ea0b6b3-2ea9-443c-9b4c-cc3a5ba34863
+  - e10936f4-bfe6-4ea3-87ed-f31fe75c9e8e
+  - 8ef81709-ec22-407d-8640-3360aa31aa4f
+  - 74fd0e59-7505-4bd0-ac77-510a766e46f1
+  - 307f7efa-9abc-4708-aac6-bca70897a796
+  - 6ad1bda5-6b87-4b22-9306-d09bb75d6173
+  - 2546ba14-2970-4e49-b010-731894e4ca79
+  - 6257f01d-a29f-433a-a285-a2c2ea5f442b
+  review_after: 2027-01-20T23:35:00+00:00
+  reviewed_at: 2026-12-21T23:35:00+00:00

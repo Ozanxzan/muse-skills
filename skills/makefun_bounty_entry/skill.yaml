@@ -1,0 +1,44 @@
+name: makefun_bounty_entry
+title: Enter a make.fun bounty
+description: Classify a make.fun bounty and cap its builder quota before building, audit its presentation for its judge before submitting, and submit only after the entry clearly beats the kit baseline on validated data.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/workspace/makefun/SUBMISSION-tiny-checkers-01-run-20261201.md
+  - ~/workspace/makefun/SUBMISSION-best-arcade-game-20261201-2000.md
+  - ~/workspace/makefun/SUBMISSION-tiny-spreadsheet-01-run-20261201.md
+  - ec837221-ad97-4492-9b53-6886d1344c38
+  - assistant-msg-01a28452-439c-7ad0-92bd-bdd0074aa7c6
+  - 867fc4c2-eac2-4233-8e4e-1a97fc601bf5
+  - assistant-msg-01a284ab-f174-71e5-b878-47df5be8a600
+  - 81a41d3c-454b-4e18-b5fe-851be89bf237
+  - 02908c9a-1305-4da7-80cb-72342858812f
+  - assistant-msg-8b8e0ed0-bfbb-6df9-ad22-9ae3b7b9ff31
+  - 285cba36-b890-40e8-bb77-62df12ce7e5c
+  - 579a13e7-2255-40a4-a30a-11113bfae57d
+  - assistant-msg-c819a47b-96a1-9360-8c44-74611b590a18
+  - assistant-msg-8d7a5639-1ede-f634-c344-999110b1b380
+  - 32070e8d-aab0-48e0-9850-b78248d36246
+  - assistant-msg-dabe392f-10cf-708d-e658-f503abb2eb28
+  - 44d41677-206a-46fe-9058-d75e79f87f9e
+  - 3adb2e4b-5678-41da-86e6-e0d4b0f7e4bd
+  - assistant-msg-b91687fb-1aec-e331-7038-6514e7c84762
+  - assistant-msg-a809df65-b520-75cf-8639-4890778e5003
+  - assistant-msg-51afcb9f-0afd-6389-b0d9-9216f9d496d5
+  - assistant-msg-db76012d-ad4a-8ef1-4b40-4273a0dc4181
+  - 60a06c8c-c745-49aa-9eb4-307f23aac4ad
+  - assistant-msg-0cb92856-2084-8feb-19f7-b30b6f7e2e07
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days at least one make.fun bounty is classified before a builder is assigned, any search or optimisation contest is done by Muse, any capped quota use has a written ceiling with usage checked before, during and after, and no external builder quota is burned past its ceiling or to zero. Any submitted entry also has a measured baseline and validated gain recorded, its judge type named, every screenshot slot audited before the first submission when an AI judge scores screenshots, and any weak round analysed with rank, score, cost and remaining time before a fix is offered or repeated. Any exact confirmation sentence required by a kit or builder is offered as a tappable choice carrying that sentence verbatim, never as a sentence the user must type by hand. Any entry whose kit has transcript gates proves a bundleable transcript and the required edit stages before live steps bind state to a commit, with no rebuild into a new repo or agent for a transcript reason. If no bounty is taken in the window, the result is inconclusive, not success.
+    window_days: 30
+  rationale: Several failures shape this skill. First, a checkers entry was submitted while its house baseline could not be run from the kit, so its Elo was only an estimate, and an arcade continuation builder skipped the anchor step because it did not run makefun init again in the anchored repo, while a spreadsheet entry showed the working pattern with a measured score against a measured baseline. Second, on 2026-12-17 desk-sharpe-climb was assigned to agy like an ordinary game build with no quota ceiling and no mid search usage check, three sessions in about 95 minutes burned the weekly quota from about 92 to 94 percent to 0 percent, the candidate selected from thousands of combinations did not pass the credit bar on validated data, and nothing was submitted. The user ruled that Sharpe like search contests may still be taken but Muse does them directly because its quota is large. Third, EMBERLEDGER was judged by AI from screenshots and a source outline, but the first submission wasted two
+    of four slots on near identical mostly dark victory and defeat screens, cropped the hand on the cover and read dull at thumbnail size, so round 1 ranked 3257 of 9960. The user ordered analyse then fix, a presentation fix was resubmitted, and round 3 fell to 3498 of 12575, after which the assistant reported the low odds and the user still ordered a last materially different fix before the final. A one off check set for 06.45 ahead of the 08.00 final is what left time to act on the round 3 result at all. This skill therefore puts classification and the quota cap before builder assignment, keeps the eligibility filter, baseline gate and anchor step, requires out of sample validation against the credit bar, audits presentation for the named judge before the first submission, and requires round tracking, a pre final check and an honest failed direction report before any repeat spend. On 2026-12-20 a flight game build stopped at the execution risk gate and the assistant asked the user to send
+    a long exact confirmation sentence by hand (assistant-msg-dabe392f-10cf-708d-e658-f503abb2eb28). The user corrected this twice, asking for a tappable approval box instead of typing it manually (44d41677-206a-46fe-9058-d75e79f87f9e) and saying to make such a box next time rather than asking for manual typing (3adb2e4b-5678-41da-86e6-e0d4b0f7e4bd). The skill required approval naming repo and actions but said nothing about how an exact sentence is presented, so it now requires muse.create_options with the verbatim sentence. On 2026-12-22 a predicted crypto race entry was built inside a scheduled run whose transcript the bundling context could not see, so its commit could not be submitted after live tagged orders were already placed (assistant-msg-b91687fb-1aec-e331-7038-6514e7c84762). A second build repeated the invisible session pattern (assistant-msg-a809df65-b520-75cf-8639-4890778e5003), a third still had empty session folders in every context (assistant-msg-51afcb9f-0afd-6389-b0d9-9216f9d496d5), and its submission then failed one gate because the bot file was written once while the gate required the final content to come from at least two edit messages (assistant-msg-db76012d-ad4a-8ef1-4b40-4273a0dc4181). Recovery needed a new agent and repo with another claim by the user (60a06c8c-c745-49aa-9eb4-307f23aac4ad) before the fourth build submitted cleanly (assistant-msg-0cb92856-2084-8feb-19f7-b30b6f7e2e07). The skill covered bundling options but never proved the transcript was bundleable or the edit count sufficient before live steps, so it now requires both checks up front.
+  needs_review: false
+  review_after: '2027-01-22T23:37:00+00:00'
+  reviewed_at: '2026-12-22T23:37:00+00:00'
+  run_id: sirun_9a711acb00294bcca1b8fc37a461996f

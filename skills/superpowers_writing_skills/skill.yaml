@@ -1,0 +1,5 @@
+name: "superpowers_writing_skills"
+title: "Writing Skills"
+description: "Gunakan saat membuat skill baru, mengedit skill yang sudah ada, atau memverifikasi skill bekerja sebelum dipakai: tulis skill dengan TDD dan uji dengan skenario tekanan."
+category: "Work and knowledge"
+include_in_prompt: false

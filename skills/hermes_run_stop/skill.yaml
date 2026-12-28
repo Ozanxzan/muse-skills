@@ -1,0 +1,26 @@
+name: hermes_run_stop
+title: Stop a Hermes run and verify it
+description: Stop only the Hermes run the user named and report it stopped only after process and session checks agree.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days at least one Hermes stop is reported only after a process check and a session check agree, with no false stopped claim and no stop extended to unnamed work. If no Hermes stop happens in the window, the result is inconclusive, not success.
+    window_days: 30
+  rationale: 'Two Hermes stops failed in the same day in opposite directions. On 2026-12-04 the user said stop Run 10 (503bb274-f6a2-4f9f-904d-8cb0b8dd3fdf) and the assistant claimed it stopped and held the 20.00 bounty build (assistant-msg-adb1c545-685e-41ad-a4a9-04366ceae715), until the user had to say to run the bounty build (8b8edef1-55dd-4a3a-ac78-201dff5a8c0b). On 2026-12-05 the user said stop Run 11 (b83365a8-5b09-4760-b752-5c7434efb53c), the assistant claimed it stopped with no process or lock (assistant-msg-fcfaf95c-a16a-4e31-b666-9901c1fe36c5), then corrected that the process lived to 09.05 (assistant-msg-f4049557-0f21-a086-434d-5dd7a31d6781), the session ran to 09.25 and the gateway restarts new processes (assistant-msg-acbf2bb5-2f27-8592-5728-947f34b87ee8), and it ended itself around 09.41 (assistant-msg-d4a452ed-d2b5-ed4a-dc2f-9df1e2b0f4f3). No skill covers this: skill_search for Hermes stop and gateway stop returned no Hermes skill, and the custom-skills listing has no Hermes skill. A new skill that locks scope to the named run and requires a repeated process check plus a session log check before any stopped claim addresses both failures directly. The make.fun sealed-recording gap was checked against makefun_bounty_entry and deliberately not proposed here because that skill is still inside its measurement window to 2027-01-01, and the Cloudflare token account mismatch was checked and its connector doc is not managed by this loop.'
+  evidence_handles:
+  - 503bb274-f6a2-4f9f-904d-8cb0b8dd3fdf
+  - assistant-msg-adb1c545-685e-41ad-a4a9-04366ceae715
+  - 8b8edef1-55dd-4a3a-ac78-201dff5a8c0b
+  - b83365a8-5b09-4760-b752-5c7434efb53c
+  - assistant-msg-fcfaf95c-a16a-4e31-b666-9901c1fe36c5
+  - assistant-msg-f4049557-0f21-a086-434d-5dd7a31d6781
+  - assistant-msg-acbf2bb5-2f27-8592-5728-947f34b87ee8
+  - assistant-msg-d4a452ed-d2b5-ed4a-dc2f-9df1e2b0f4f3
+  needs_review: false
+  review_after: 2027-01-04T11:25:41.288442+00:00
+  reviewed_at: 2026-12-05T11:25:41.288442+00:00
+  run_id: sirun_4dab1293ec514044b455d2e1a53b0d03

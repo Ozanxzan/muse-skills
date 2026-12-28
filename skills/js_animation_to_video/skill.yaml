@@ -1,0 +1,20 @@
+name: js_animation_to_video
+title: Turn JavaScript animation into video
+description: Turn a JavaScript canvas animation into an MP4 or GIF with the local renderer when the user sends an image or video to animate.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:33e18e02-5882-4d5a-a155-d691a2eb52e6
+  - message:c11955f4-74c7-4bd8-92dc-96e8db0096ed
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days at least one narrated animation-to-video task completes with one voice and one speed across all scenes and no voice-consistency rework. If no narrated video task is requested in the window, the result is inconclusive, not success.
+    window_days: 30
+  needs_review: false
+  rationale: The How AI Works video mixed narration speeds across scenes (scene 1 speed 90, scenes 2 to 7 speed 100, closing 110), the user demanded one consistent voice to the end, and the fix required re-rendering all 8 scenes with Aria at speed 90 plus a re-upload and deletion of the old male-voice video. The managed skill covered the deterministic draw contract and chunked rendering but said nothing about narration, so the same rework can recur on the next narrated video.
+  review_after: 2027-01-26T23:35:00+00:00
+  reviewed_at: 2026-12-27T23:35:00+00:00
+  run_id: sirun_9912837522fe473b839259e1be4b2c12

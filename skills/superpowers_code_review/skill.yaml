@@ -1,0 +1,5 @@
+name: "superpowers_code_review"
+title: "Code Review"
+description: "Gunakan saat menyelesaikan tugas atau fitur besar dan sebelum merge untuk meminta review, dan saat menerima feedback review: verifikasi dulu sebelum menerapkan."
+category: "Work and knowledge"
+include_in_prompt: false
