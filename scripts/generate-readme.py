@@ -44,6 +44,7 @@ for d in sorted(SKILLS.iterdir()):
 
 out = []
 out.append("# Muse Skills\n")
+out.append("![Maskot Muse yang lucu dengan kotak skill](assets/muse-mascot.webp)\n")
 out.append("Kumpulan skill custom Muse (Alpha) milik Zan, diekspor 28 Desember 2026.\n")
 out.append(f"- **{len(rows)} skill** di folder [`skills/`](skills/), masing-masing dengan `SKILL.md` dan file pendampingnya.")
 out.append("- Skill bawaan sistem Muse dan skill privat/personal tidak dimasukkan.")

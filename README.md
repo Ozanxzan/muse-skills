@@ -1,5 +1,7 @@
 # Muse Skills
 
+![Maskot Muse yang lucu dengan kotak skill](assets/muse-mascot.webp)
+
 Kumpulan skill custom Muse (Alpha) milik Zan, diekspor 28 Desember 2026.
 
 - **145 skill** di folder [`skills/`](skills/), masing-masing dengan `SKILL.md` dan file pendampingnya.
