@@ -6,7 +6,7 @@ Kumpulan **145 skill custom untuk Muse**, masing-masing dengan `SKILL.md` dan fi
 
 ## Download
 
-**[Download muse-skills.zip](muse-skills.zip)** — semua 145 skill dalam satu file ZIP.
+**[Download muse-skills.zip](https://github.com/Ozanxzan/muse-skills/releases/latest/download/muse-skills.zip)** — semua 145 skill dalam satu file ZIP.
 
 Atau clone repo ini:
 
